@@ -1,1 +1,42 @@
-{}
+{
+  "s57_a975f4d2aa6e316523f28ad934864831": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Zipline",
+      "title": "Embedded Software Engineering Intern (Summer 2027)",
+      "location": "South San Francisco, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497029135",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497029135",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_82e228310b634e9273e059de0d098c96": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Garmin",
+      "title": "Embedded Software Engineer Intern (Audio Products)",
+      "location": "Portland, OR, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4496530105",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4496530105",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
