@@ -1748,5 +1748,25 @@
       "tag": "fvxhh4P3SOzDTCRFoR0nHw==",
       "ciphertext": "DrKxTqa8cWt7SYaXOf0oqgKbGXnWTXfLDCjLDv2+u8ND5ULzdIa2C72Lo9Nt+qNeZ3rFP+JTy+Dk6yBsawMTun3P0m/2zkWjOC/VZ4ygmI7ylpNIzqUaQBb1IAjU64DOtUQmnn3ziyy26cb5SUVzyWtbey5dBYcvzslfNoKW9cDtWRdF"
     }
+  },
+  "47c4ceed58808e4100edb1c50dec69162b5e508170720529f5bc1757360a62dc": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Optical Metrology (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4494822934",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4494822934",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-01T15:02:10.743878Z",
+    "first_pending_at": 1796137330.7438917,
+    "last_progress_at": 1796137330.7438917,
+    "attempts_without_progress": 0
   }
 }
