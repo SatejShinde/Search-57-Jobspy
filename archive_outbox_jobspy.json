@@ -1608,5 +1608,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "88d571ba9a64fbfdd1789388413de2f442d050723cea147dc65ab9989f17236f": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, PyTorch On-Device (PhD)",
+      "location": "Menlo Park, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4494835442",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4494835442",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-01T12:01:53.015161Z",
+    "first_pending_at": 1796126513.0151749,
+    "last_progress_at": 1796126513.0151749,
+    "attempts_without_progress": 0
+  },
+  "3849dbb4cdb8ea268b7c054342dc83b41fdf22c0302765fd5399f27f90068ea9": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Thermal Engineer Intern",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4494834584",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4494834584",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-01T12:01:53.019948Z",
+    "first_pending_at": 1796126513.0199583,
+    "last_progress_at": 1796126513.0199583,
+    "attempts_without_progress": 0
   }
 }
