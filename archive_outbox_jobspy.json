@@ -1713,5 +1713,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "de090b83fb1b34b2d0df6d2bb20ab7c1cccd50770099785524651abc6756c1bd": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Business Analytics, Intern",
+      "location": "Sunnyvale, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4494840225",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4494840225",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-01T14:01:49.976211Z",
+    "first_pending_at": 1796133709.9762287,
+    "last_progress_at": 1796133709.9762287,
+    "attempts_without_progress": 0
   }
 }
