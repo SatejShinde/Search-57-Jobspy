@@ -1626,8 +1626,8 @@
     "retrieval_payload": {},
     "observed_at": "2026-12-01T12:01:53.015161Z",
     "first_pending_at": 1796126513.0151749,
-    "last_progress_at": 1796126513.0151749,
-    "attempts_without_progress": 1,
+    "last_progress_at": 1796126571.2678714,
+    "attempts_without_progress": 0,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1636,7 +1636,13 @@
         "exception_type": "ValueError"
       }
     ],
-    "last_error": "invalid_record_or_ciphertext"
+    "last_error": "invalid_record_or_ciphertext",
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "UyW3t9qFtIHDYucQ",
+      "tag": "GGAfCh3/hYpF4tgaN+rSHg==",
+      "ciphertext": "XJg3BxHONU/S0STx1qE8MK9TeSSSH+gLSWKGYMYAFRrA4dNoJnp2TGNwkZAuSbvfNjMKsmyZqqH+07VFclPWYKByehmKdblWqt4Ls/ty2vkfOKQWjk2eF+hEpDvVon6VyElvcHsL24b7brjdI/rnv4zowOeZx70FPd0uzNYzpuGxUTUQ"
+    }
   },
   "3849dbb4cdb8ea268b7c054342dc83b41fdf22c0302765fd5399f27f90068ea9": {
     "record": {
@@ -1655,8 +1661,8 @@
     "retrieval_payload": {},
     "observed_at": "2026-12-01T12:01:53.019948Z",
     "first_pending_at": 1796126513.0199583,
-    "last_progress_at": 1796126513.0199583,
-    "attempts_without_progress": 1,
+    "last_progress_at": 1796126572.0498645,
+    "attempts_without_progress": 0,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1665,6 +1671,12 @@
         "exception_type": "ValueError"
       }
     ],
-    "last_error": "invalid_record_or_ciphertext"
+    "last_error": "invalid_record_or_ciphertext",
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "tY0sj99AMAKiglf9",
+      "tag": "6YyZn2O1KFHNtDHVWtYTuQ==",
+      "ciphertext": "i0PVDCuM97zeJbVCQisOopXFRUdU7LGejkBQStw/FPuDZdXDElUkOnU70rrIgM1DMvlsrISRiRKXF/9lX+8pQZpRSpti6g2mpx0nQiNZpdmqNJQGEer1sA83os66EYh7eOgwzL86sC2wAm06AhMLGg3mMgkyv9ZEtm4MZTDm8LP1Z+8j"
+    }
   }
 }
