@@ -2203,5 +2203,65 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "92d228ef33fffd08a27c461a3b768936f91fa1a04bbbe204c3d5aa234773a168": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI Core Machine Learning (PhD)",
+      "location": "New York, NY, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4495133735",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4495133735",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-02T09:02:17.591865Z",
+    "first_pending_at": 1796202137.5918775,
+    "last_progress_at": 1796202137.5918775,
+    "attempts_without_progress": 0
+  },
+  "25b5b2144010f4c8bd5d696da0efaccacd03a6516874a864d2d561dd886e502a": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)",
+      "location": "New York, NY, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4495142517",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4495142517",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-02T09:02:17.595732Z",
+    "first_pending_at": 1796202137.5957396,
+    "last_progress_at": 1796202137.5957396,
+    "attempts_without_progress": 0
+  },
+  "1d721918e2d6d1c7d88bac22459666a05067ea119b37c8d90bdfb5e5792a857e": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, MSL - Multimodal Agentic Post-Training (PhD)",
+      "location": "Menlo Park, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4495134614",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4495134614",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-02T09:02:17.599383Z",
+    "first_pending_at": 1796202137.59939,
+    "last_progress_at": 1796202137.59939,
+    "attempts_without_progress": 0
   }
 }
