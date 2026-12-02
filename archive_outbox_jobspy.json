@@ -2413,5 +2413,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "7adb8e7191171b4f222a64ab430fba038486e734a1b52b3f4ad8a5e05fd381ba": {
+    "record": {
+      "collector": "jobspy",
+      "company": "EngRadar",
+      "title": "Embedded Software Engineering Intern",
+      "location": "Sunnyvale, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497673884",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497673884",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-02T20:03:18.934257Z",
+    "first_pending_at": 1796241798.9342713,
+    "last_progress_at": 1796241798.9342713,
+    "attempts_without_progress": 0
   }
 }
