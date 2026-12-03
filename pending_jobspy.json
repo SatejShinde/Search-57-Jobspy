@@ -1,1 +1,22 @@
-{}
+{
+  "s57_fb3742c60343a4b9548c0a2f3c110dcd": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Raytheon",
+      "title": "Electrical Engineering Intern (Summer 2027)",
+      "location": "El Segundo, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498104619",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498104619",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
