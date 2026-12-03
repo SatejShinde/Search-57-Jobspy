@@ -2623,5 +2623,25 @@
       "tag": "dkHB0AqdRCtejF57FVBZbg==",
       "ciphertext": "8uFQYOGXSF1TIUs5LrRHkQzq/DjO3SUgl/1x/ZpqsRpSYHNb28UpBsIq1k99TfGHKlatGIwNCmqJLhDP0DDFWVfwBZElW43Yy94AWZlTrth9laCPk8uVG5KwFe+NMtQcyFwejFDmwP0emhyg7gNo27LeMric7+jq0WU9y3m0Sagxa4da"
     }
+  },
+  "716069ed7dfbba7079912c4a8e8cff1a5f8af63d76e748883bd32ade026d6862": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Shield",
+      "title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
+      "location": "Seattle, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498108369",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498108369",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-03T15:02:36.013095Z",
+    "first_pending_at": 1796310156.0131145,
+    "last_progress_at": 1796310156.0131145,
+    "attempts_without_progress": 0
   }
 }
