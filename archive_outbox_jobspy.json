@@ -2833,5 +2833,65 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "b54fa76c4f14364f63c334a5bc86ee0d66772447e1a1f4f38ccd8fca7d3ec350": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+      "location": "New York, NY, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4496141053",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4496141053",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-04T18:02:10.761322Z",
+    "first_pending_at": 1796407330.7613375,
+    "last_progress_at": 1796407330.7613375,
+    "attempts_without_progress": 0
+  },
+  "0a72555be3ebe077a4ec64947c5d9ec2d17baf9b5f7f2de21f16a9b0de7a9e5b": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Agentic Robot Policy (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4496123657",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4496123657",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-04T18:02:10.765655Z",
+    "first_pending_at": 1796407330.7656631,
+    "last_progress_at": 1796407330.7656631,
+    "attempts_without_progress": 0
+  },
+  "d830fe3e5617691f9684e3acecad22ba36f172efd4ff5698f6fc348fb7178248": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Robotics Sim-to-Real Learning (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4496120857",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4496120857",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-04T18:02:10.769424Z",
+    "first_pending_at": 1796407330.7694309,
+    "last_progress_at": 1796407330.7694309,
+    "attempts_without_progress": 0
   }
 }
