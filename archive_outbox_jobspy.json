@@ -2973,5 +2973,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "cf139cd59e9ca28a747a6ea119f19d6144e1124d81103cbdfef8f260add98e22": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Sandisk",
+      "title": "Summer 2027 - SSD Firmware Infrastructure Intern",
+      "location": "Rochester, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498261435",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498261435",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-04T22:02:22.155591Z",
+    "first_pending_at": 1796421742.1556098,
+    "last_progress_at": 1796421742.1556098,
+    "attempts_without_progress": 0
   }
 }
