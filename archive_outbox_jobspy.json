@@ -3253,5 +3253,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "11a76b2cbb7ebe088748f4c78e5008b204a6bd7b303cebf825055970b2881a30": {
+    "record": {
+      "collector": "jobspy",
+      "company": "DZYNE Technologies",
+      "title": "Intern, Electrical Engineering",
+      "location": "Irvine, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497715357",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497715357",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-05T09:02:54.729148Z",
+    "first_pending_at": 1796461374.7291603,
+    "last_progress_at": 1796461374.7291603,
+    "attempts_without_progress": 0
+  },
+  "d0ec6515b68ac5447d55fb7f0ac1f2a864b46649a338ec0e6bfef5bf60fe34df": {
+    "record": {
+      "collector": "jobspy",
+      "company": "PACCAR Technical Center",
+      "title": "Summer Internship 2027 - Control Systems Test Engineering",
+      "location": "Mount Vernon, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498264031",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498264031",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-05T09:02:54.734004Z",
+    "first_pending_at": 1796461374.7340128,
+    "last_progress_at": 1796461374.7340128,
+    "attempts_without_progress": 0
   }
 }
