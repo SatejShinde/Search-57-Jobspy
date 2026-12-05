@@ -1,1 +1,42 @@
-{}
+{
+  "s57_2b5a09cdcd3d4d8de2363bdcdd702173": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Altera",
+      "title": "Embedded Solutions-Intern",
+      "location": "San Jose, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498842371",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498842371",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_186041941f0397f2572a686ef4cbb876": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Bloom Energy",
+      "title": "Controls Engineering Intern",
+      "location": "San Jose, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498835466",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498835466",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
