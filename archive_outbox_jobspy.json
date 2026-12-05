@@ -3393,5 +3393,25 @@
       "tag": "iUUMSghQEV61bg/qwtHDjw==",
       "ciphertext": "LbBSoWy5E1GDoVoiL/hb1o15YK3CnCLBS72AQPSJisxcgKh/J2G026Zf4NrkYs/WsYQwKB1187Xj6SGvhvBIwjzat854tb6Zr2HlOiFqmPD9zRU88dB9ebVYz3v73oAMeBoj0fk2eL4SPsHZ2mtDvbgUaNz/pq48Msa7Kfcql9u0fmsS"
     }
+  },
+  "74113a8612669933989b8d0d6952981c20e6e2594ed4a5caeea801031f8009b6": {
+    "record": {
+      "collector": "jobspy",
+      "company": "CHIRP Robotics Corporation",
+      "title": "Hardware Intern – Electrical / Embedded Systems",
+      "location": "Torrance, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498923193",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498923193",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-05T20:02:44.842767Z",
+    "first_pending_at": 1796500964.8427868,
+    "last_progress_at": 1796500964.8427868,
+    "attempts_without_progress": 0
   }
 }
