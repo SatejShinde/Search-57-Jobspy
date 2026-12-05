@@ -17,7 +17,7 @@
     "observed_at": "2026-11-24T01:02:33.866766Z",
     "first_pending_at": 1795482153.8667793,
     "last_progress_at": 1795482154.0574322,
-    "attempts_without_progress": 539,
+    "attempts_without_progress": 540,
     "encrypted_detail": {
       "v": 1,
       "iv": "U6+hJaTblAPPQO70",
@@ -52,7 +52,7 @@
     "observed_at": "2026-11-24T01:02:34.058179Z",
     "first_pending_at": 1795482154.0581954,
     "last_progress_at": 1795482216.8654873,
-    "attempts_without_progress": 538,
+    "attempts_without_progress": 539,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -87,7 +87,7 @@
     "observed_at": "2026-11-24T01:02:34.058682Z",
     "first_pending_at": 1795482154.058689,
     "last_progress_at": 1795482218.1610215,
-    "attempts_without_progress": 538,
+    "attempts_without_progress": 539,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -122,7 +122,7 @@
     "observed_at": "2026-11-24T01:02:34.059133Z",
     "first_pending_at": 1795482154.059139,
     "last_progress_at": 1795482218.8921437,
-    "attempts_without_progress": 538,
+    "attempts_without_progress": 539,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -157,7 +157,7 @@
     "observed_at": "2026-11-24T09:02:00.020695Z",
     "first_pending_at": 1795510920.0207095,
     "last_progress_at": 1795510978.0197835,
-    "attempts_without_progress": 522,
+    "attempts_without_progress": 523,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -192,7 +192,7 @@
     "observed_at": "2026-11-24T13:01:53.965960Z",
     "first_pending_at": 1795525313.9659736,
     "last_progress_at": 1795525314.204404,
-    "attempts_without_progress": 515,
+    "attempts_without_progress": 516,
     "encrypted_detail": {
       "v": 1,
       "iv": "3b1hJo9vZkmu51+s",
@@ -227,7 +227,7 @@
     "observed_at": "2026-11-24T18:02:30.860986Z",
     "first_pending_at": 1795543350.8610027,
     "last_progress_at": 1795543413.5895243,
-    "attempts_without_progress": 504,
+    "attempts_without_progress": 505,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -262,7 +262,7 @@
     "observed_at": "2026-11-24T23:03:50.145882Z",
     "first_pending_at": 1795561430.1458972,
     "last_progress_at": 1795561430.4219465,
-    "attempts_without_progress": 495,
+    "attempts_without_progress": 496,
     "encrypted_detail": {
       "v": 1,
       "iv": "5bfN0azv/D2wGXOQ",
@@ -297,7 +297,7 @@
     "observed_at": "2026-11-24T23:03:50.423431Z",
     "first_pending_at": 1795561430.4234471,
     "last_progress_at": 1795561492.2920399,
-    "attempts_without_progress": 494,
+    "attempts_without_progress": 495,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -332,7 +332,7 @@
     "observed_at": "2026-11-25T00:02:37.939287Z",
     "first_pending_at": 1795564957.939305,
     "last_progress_at": 1795565022.422885,
-    "attempts_without_progress": 492,
+    "attempts_without_progress": 493,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -367,7 +367,7 @@
     "observed_at": "2026-11-25T01:02:41.022221Z",
     "first_pending_at": 1795568561.0222378,
     "last_progress_at": 1795568561.2542553,
-    "attempts_without_progress": 491,
+    "attempts_without_progress": 492,
     "encrypted_detail": {
       "v": 1,
       "iv": "ksy+Bfabe5FSnKct",
@@ -402,7 +402,7 @@
     "observed_at": "2026-11-25T01:02:41.256013Z",
     "first_pending_at": 1795568561.2560291,
     "last_progress_at": 1795568561.2902648,
-    "attempts_without_progress": 491,
+    "attempts_without_progress": 492,
     "encrypted_detail": {
       "v": 1,
       "iv": "m0mb8+jfEa3OF3JT",
@@ -437,7 +437,7 @@
     "observed_at": "2026-11-25T01:02:41.292202Z",
     "first_pending_at": 1795568561.2922187,
     "last_progress_at": 1795568632.010753,
-    "attempts_without_progress": 490,
+    "attempts_without_progress": 491,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -472,7 +472,7 @@
     "observed_at": "2026-11-25T01:02:41.293566Z",
     "first_pending_at": 1795568561.2935753,
     "last_progress_at": 1795568633.3428025,
-    "attempts_without_progress": 490,
+    "attempts_without_progress": 491,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -507,7 +507,7 @@
     "observed_at": "2026-11-25T01:02:41.294864Z",
     "first_pending_at": 1795568561.2948723,
     "last_progress_at": 1795568634.6882334,
-    "attempts_without_progress": 490,
+    "attempts_without_progress": 491,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -542,7 +542,7 @@
     "observed_at": "2026-11-25T02:01:41.977467Z",
     "first_pending_at": 1795572101.977479,
     "last_progress_at": 1795572104.146301,
-    "attempts_without_progress": 489,
+    "attempts_without_progress": 490,
     "encrypted_detail": {
       "v": 1,
       "iv": "YlZgdhjxaEvPyLAN",
@@ -577,7 +577,7 @@
     "observed_at": "2026-11-25T05:02:39.252030Z",
     "first_pending_at": 1795582959.2520406,
     "last_progress_at": 1795582959.4332404,
-    "attempts_without_progress": 483,
+    "attempts_without_progress": 484,
     "encrypted_detail": {
       "v": 1,
       "iv": "j96TVkbHqw14FWPn",
@@ -612,7 +612,7 @@
     "observed_at": "2026-11-25T05:02:39.435729Z",
     "first_pending_at": 1795582959.4357448,
     "last_progress_at": 1795583022.9354432,
-    "attempts_without_progress": 482,
+    "attempts_without_progress": 483,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -647,7 +647,7 @@
     "observed_at": "2026-11-25T06:02:31.905440Z",
     "first_pending_at": 1795586551.905453,
     "last_progress_at": 1795586603.2203789,
-    "attempts_without_progress": 480,
+    "attempts_without_progress": 481,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -682,7 +682,7 @@
     "observed_at": "2026-11-25T13:01:52.995932Z",
     "first_pending_at": 1795611712.9959512,
     "last_progress_at": 1795611713.1824331,
-    "attempts_without_progress": 467,
+    "attempts_without_progress": 468,
     "encrypted_detail": {
       "v": 1,
       "iv": "9sNF31F5IOZmI3Fo",
@@ -717,7 +717,7 @@
     "observed_at": "2026-11-25T13:01:53.185042Z",
     "first_pending_at": 1795611713.18506,
     "last_progress_at": 1795611713.2180324,
-    "attempts_without_progress": 467,
+    "attempts_without_progress": 468,
     "encrypted_detail": {
       "v": 1,
       "iv": "qoS9rMMRVxYudLYr",
@@ -752,7 +752,7 @@
     "observed_at": "2026-11-25T17:03:10.990851Z",
     "first_pending_at": 1795626190.9908705,
     "last_progress_at": 1795626246.870695,
-    "attempts_without_progress": 460,
+    "attempts_without_progress": 461,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -787,7 +787,7 @@
     "observed_at": "2026-11-25T19:01:48.888577Z",
     "first_pending_at": 1795633308.8885891,
     "last_progress_at": 1795633309.132255,
-    "attempts_without_progress": 457,
+    "attempts_without_progress": 458,
     "encrypted_detail": {
       "v": 1,
       "iv": "ccLJoQiFZ5wgACNM",
@@ -822,7 +822,7 @@
     "observed_at": "2026-11-25T20:02:52.766123Z",
     "first_pending_at": 1795636972.7661366,
     "last_progress_at": 1795637068.1886702,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -857,7 +857,7 @@
     "observed_at": "2026-11-25T20:02:52.768344Z",
     "first_pending_at": 1795636972.7683547,
     "last_progress_at": 1795637069.2903562,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -892,7 +892,7 @@
     "observed_at": "2026-11-25T20:02:52.770258Z",
     "first_pending_at": 1795636972.770265,
     "last_progress_at": 1795637070.5730383,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -927,7 +927,7 @@
     "observed_at": "2026-11-25T20:02:52.772158Z",
     "first_pending_at": 1795636972.772165,
     "last_progress_at": 1795637071.7938485,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -962,7 +962,7 @@
     "observed_at": "2026-11-25T20:02:52.774072Z",
     "first_pending_at": 1795636972.7740796,
     "last_progress_at": 1795637073.1694937,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -997,7 +997,7 @@
     "observed_at": "2026-11-25T20:02:52.775971Z",
     "first_pending_at": 1795636972.7759774,
     "last_progress_at": 1795637074.4032774,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1032,7 +1032,7 @@
     "observed_at": "2026-11-25T20:02:52.777835Z",
     "first_pending_at": 1795636972.7778416,
     "last_progress_at": 1795637075.5626938,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1067,7 +1067,7 @@
     "observed_at": "2026-11-25T20:02:52.779759Z",
     "first_pending_at": 1795636972.7797658,
     "last_progress_at": 1795637076.0738266,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1102,7 +1102,7 @@
     "observed_at": "2026-11-25T20:02:52.781719Z",
     "first_pending_at": 1795636972.781726,
     "last_progress_at": 1795637077.1771958,
-    "attempts_without_progress": 454,
+    "attempts_without_progress": 455,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1137,7 +1137,7 @@
     "observed_at": "2026-11-26T01:02:38.295334Z",
     "first_pending_at": 1795654958.2953444,
     "last_progress_at": 1795654958.4657736,
-    "attempts_without_progress": 445,
+    "attempts_without_progress": 446,
     "encrypted_detail": {
       "v": 1,
       "iv": "U0AS47qax5gsRKqH",
@@ -1172,7 +1172,7 @@
     "observed_at": "2026-11-26T01:02:38.469605Z",
     "first_pending_at": 1795654958.469618,
     "last_progress_at": 1795654958.5075343,
-    "attempts_without_progress": 445,
+    "attempts_without_progress": 446,
     "encrypted_detail": {
       "v": 1,
       "iv": "c6189g01/MGkgS5E",
@@ -1207,7 +1207,7 @@
     "observed_at": "2026-11-26T01:02:38.511247Z",
     "first_pending_at": 1795654958.511259,
     "last_progress_at": 1795654958.547446,
-    "attempts_without_progress": 445,
+    "attempts_without_progress": 446,
     "encrypted_detail": {
       "v": 1,
       "iv": "RgMbtaCJrGHzrs4e",
@@ -1242,7 +1242,7 @@
     "observed_at": "2026-11-26T06:02:46.741580Z",
     "first_pending_at": 1795672966.7415955,
     "last_progress_at": 1795673019.6070292,
-    "attempts_without_progress": 434,
+    "attempts_without_progress": 435,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1277,7 +1277,7 @@
     "observed_at": "2026-11-27T16:03:00.878913Z",
     "first_pending_at": 1795795380.8789296,
     "last_progress_at": 1795795381.0257392,
-    "attempts_without_progress": 367,
+    "attempts_without_progress": 368,
     "encrypted_detail": {
       "v": 1,
       "iv": "aFXbIg5LYxVr2Gho",
@@ -1312,7 +1312,7 @@
     "observed_at": "2026-11-27T23:01:56.969851Z",
     "first_pending_at": 1795820516.969867,
     "last_progress_at": 1795820517.2772372,
-    "attempts_without_progress": 353,
+    "attempts_without_progress": 354,
     "encrypted_detail": {
       "v": 1,
       "iv": "H5LPrOQTgIgfdOPK",
@@ -1347,7 +1347,7 @@
     "observed_at": "2026-12-01T03:02:12.946722Z",
     "first_pending_at": 1796094132.9467397,
     "last_progress_at": 1796094133.151621,
-    "attempts_without_progress": 201,
+    "attempts_without_progress": 202,
     "encrypted_detail": {
       "v": 1,
       "iv": "pabuMNJuabInHV/l",
@@ -1382,7 +1382,7 @@
     "observed_at": "2026-12-01T05:03:10.029006Z",
     "first_pending_at": 1796101390.0290196,
     "last_progress_at": 1796101390.2016118,
-    "attempts_without_progress": 197,
+    "attempts_without_progress": 198,
     "encrypted_detail": {
       "v": 1,
       "iv": "hxnjSUUmKcF2s4wU",
@@ -1417,7 +1417,7 @@
     "observed_at": "2026-12-01T05:03:10.207647Z",
     "first_pending_at": 1796101390.2076626,
     "last_progress_at": 1796101456.087682,
-    "attempts_without_progress": 196,
+    "attempts_without_progress": 197,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1452,7 +1452,7 @@
     "observed_at": "2026-12-01T05:03:10.212043Z",
     "first_pending_at": 1796101390.2120543,
     "last_progress_at": 1796101456.9180393,
-    "attempts_without_progress": 196,
+    "attempts_without_progress": 197,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1487,7 +1487,7 @@
     "observed_at": "2026-12-01T07:01:48.746794Z",
     "first_pending_at": 1796108508.7468102,
     "last_progress_at": 1796108508.930566,
-    "attempts_without_progress": 193,
+    "attempts_without_progress": 194,
     "encrypted_detail": {
       "v": 1,
       "iv": "O3NrMvABTz6hMkG/",
@@ -1522,7 +1522,7 @@
     "observed_at": "2026-12-01T07:01:48.935984Z",
     "first_pending_at": 1796108508.9360018,
     "last_progress_at": 1796108508.9750125,
-    "attempts_without_progress": 193,
+    "attempts_without_progress": 194,
     "encrypted_detail": {
       "v": 1,
       "iv": "QvfJoJ/4HdMdXbWt",
@@ -1557,7 +1557,7 @@
     "observed_at": "2026-12-01T07:01:48.980502Z",
     "first_pending_at": 1796108508.9805188,
     "last_progress_at": 1796108509.021221,
-    "attempts_without_progress": 193,
+    "attempts_without_progress": 194,
     "encrypted_detail": {
       "v": 1,
       "iv": "rLUL/scP6bVCH4FR",
@@ -1592,7 +1592,7 @@
     "observed_at": "2026-12-01T10:01:55.627433Z",
     "first_pending_at": 1796119315.627454,
     "last_progress_at": 1796119315.8420625,
-    "attempts_without_progress": 187,
+    "attempts_without_progress": 188,
     "encrypted_detail": {
       "v": 1,
       "iv": "p8g+gM859E3jo+TG",
@@ -1627,7 +1627,7 @@
     "observed_at": "2026-12-01T12:01:53.015161Z",
     "first_pending_at": 1796126513.0151749,
     "last_progress_at": 1796126571.2678714,
-    "attempts_without_progress": 182,
+    "attempts_without_progress": 183,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1662,7 +1662,7 @@
     "observed_at": "2026-12-01T12:01:53.019948Z",
     "first_pending_at": 1796126513.0199583,
     "last_progress_at": 1796126572.0498645,
-    "attempts_without_progress": 182,
+    "attempts_without_progress": 183,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1697,7 +1697,7 @@
     "observed_at": "2026-12-01T13:01:43.954505Z",
     "first_pending_at": 1796130103.9545157,
     "last_progress_at": 1796130104.1251318,
-    "attempts_without_progress": 181,
+    "attempts_without_progress": 182,
     "encrypted_detail": {
       "v": 1,
       "iv": "ry5G584mZBhiY+Bd",
@@ -1732,7 +1732,7 @@
     "observed_at": "2026-12-01T14:01:49.976211Z",
     "first_pending_at": 1796133709.9762287,
     "last_progress_at": 1796133777.0979645,
-    "attempts_without_progress": 178,
+    "attempts_without_progress": 179,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1767,7 +1767,7 @@
     "observed_at": "2026-12-01T15:02:10.743878Z",
     "first_pending_at": 1796137330.7438917,
     "last_progress_at": 1796137384.0853298,
-    "attempts_without_progress": 176,
+    "attempts_without_progress": 177,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1802,7 +1802,7 @@
     "observed_at": "2026-12-01T22:04:14.949516Z",
     "first_pending_at": 1796162654.94953,
     "last_progress_at": 1796162712.180793,
-    "attempts_without_progress": 162,
+    "attempts_without_progress": 163,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1837,7 +1837,7 @@
     "observed_at": "2026-12-01T22:04:14.954228Z",
     "first_pending_at": 1796162654.954238,
     "last_progress_at": 1796162713.1997998,
-    "attempts_without_progress": 162,
+    "attempts_without_progress": 163,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -1872,7 +1872,7 @@
     "observed_at": "2026-12-01T23:02:02.064850Z",
     "first_pending_at": 1796166122.0648625,
     "last_progress_at": 1796166122.2933764,
-    "attempts_without_progress": 161,
+    "attempts_without_progress": 162,
     "encrypted_detail": {
       "v": 1,
       "iv": "St2pPVeJ0hTXanC8",
@@ -1907,7 +1907,7 @@
     "observed_at": "2026-12-01T23:02:02.298822Z",
     "first_pending_at": 1796166122.2988393,
     "last_progress_at": 1796166122.3462594,
-    "attempts_without_progress": 161,
+    "attempts_without_progress": 162,
     "encrypted_detail": {
       "v": 1,
       "iv": "jXH9lHYuClb0fE72",
@@ -1942,7 +1942,7 @@
     "observed_at": "2026-12-01T23:02:02.351922Z",
     "first_pending_at": 1796166122.3519373,
     "last_progress_at": 1796166122.3929744,
-    "attempts_without_progress": 161,
+    "attempts_without_progress": 162,
     "encrypted_detail": {
       "v": 1,
       "iv": "Z3vwgyWpY6goacXp",
@@ -1977,7 +1977,7 @@
     "observed_at": "2026-12-02T01:03:57.503496Z",
     "first_pending_at": 1796173437.50351,
     "last_progress_at": 1796173437.6651466,
-    "attempts_without_progress": 157,
+    "attempts_without_progress": 158,
     "encrypted_detail": {
       "v": 1,
       "iv": "UipMAtxqVh1nV9eA",
@@ -2012,7 +2012,7 @@
     "observed_at": "2026-12-02T01:03:57.670376Z",
     "first_pending_at": 1796173437.670389,
     "last_progress_at": 1796173437.7109358,
-    "attempts_without_progress": 157,
+    "attempts_without_progress": 158,
     "encrypted_detail": {
       "v": 1,
       "iv": "7jiaL+sxB5hMNM6g",
@@ -2047,7 +2047,7 @@
     "observed_at": "2026-12-02T01:03:57.717276Z",
     "first_pending_at": 1796173437.7172885,
     "last_progress_at": 1796173437.758012,
-    "attempts_without_progress": 157,
+    "attempts_without_progress": 158,
     "encrypted_detail": {
       "v": 1,
       "iv": "mCyO/+jE6Q0CGdwG",
@@ -2082,7 +2082,7 @@
     "observed_at": "2026-12-02T01:03:57.764236Z",
     "first_pending_at": 1796173437.7642484,
     "last_progress_at": 1796173526.7630088,
-    "attempts_without_progress": 156,
+    "attempts_without_progress": 157,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2117,7 +2117,7 @@
     "observed_at": "2026-12-02T01:03:57.770110Z",
     "first_pending_at": 1796173437.7701197,
     "last_progress_at": 1796173527.8790102,
-    "attempts_without_progress": 156,
+    "attempts_without_progress": 157,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2152,7 +2152,7 @@
     "observed_at": "2026-12-02T03:02:03.277476Z",
     "first_pending_at": 1796180523.2774885,
     "last_progress_at": 1796180523.4609895,
-    "attempts_without_progress": 153,
+    "attempts_without_progress": 154,
     "encrypted_detail": {
       "v": 1,
       "iv": "BowhFyiLawa8gYM5",
@@ -2187,7 +2187,7 @@
     "observed_at": "2026-12-02T07:01:40.917394Z",
     "first_pending_at": 1796194900.917405,
     "last_progress_at": 1796194901.0433626,
-    "attempts_without_progress": 145,
+    "attempts_without_progress": 146,
     "encrypted_detail": {
       "v": 1,
       "iv": "GeK8JGsB5b0Iqlwq",
@@ -2222,7 +2222,7 @@
     "observed_at": "2026-12-02T09:02:17.591865Z",
     "first_pending_at": 1796202137.5918775,
     "last_progress_at": 1796202192.215041,
-    "attempts_without_progress": 140,
+    "attempts_without_progress": 141,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2257,7 +2257,7 @@
     "observed_at": "2026-12-02T09:02:17.595732Z",
     "first_pending_at": 1796202137.5957396,
     "last_progress_at": 1796202192.8792012,
-    "attempts_without_progress": 140,
+    "attempts_without_progress": 141,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2292,7 +2292,7 @@
     "observed_at": "2026-12-02T09:02:17.599383Z",
     "first_pending_at": 1796202137.59939,
     "last_progress_at": 1796202194.294565,
-    "attempts_without_progress": 140,
+    "attempts_without_progress": 141,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2327,7 +2327,7 @@
     "observed_at": "2026-12-02T12:02:03.838956Z",
     "first_pending_at": 1796212923.8389788,
     "last_progress_at": 1796212987.3628445,
-    "attempts_without_progress": 134,
+    "attempts_without_progress": 135,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2362,7 +2362,7 @@
     "observed_at": "2026-12-02T12:02:03.844194Z",
     "first_pending_at": 1796212923.8442154,
     "last_progress_at": 1796212988.7603269,
-    "attempts_without_progress": 134,
+    "attempts_without_progress": 135,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2397,7 +2397,7 @@
     "observed_at": "2026-12-02T19:02:15.817693Z",
     "first_pending_at": 1796238135.8177125,
     "last_progress_at": 1796238135.9561589,
-    "attempts_without_progress": 122,
+    "attempts_without_progress": 123,
     "encrypted_detail": {
       "v": 1,
       "iv": "I5d1vEyYeznlzVX8",
@@ -2432,7 +2432,7 @@
     "observed_at": "2026-12-02T20:03:18.934257Z",
     "first_pending_at": 1796241798.9342713,
     "last_progress_at": 1796241867.083605,
-    "attempts_without_progress": 119,
+    "attempts_without_progress": 120,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2467,7 +2467,7 @@
     "observed_at": "2026-12-03T01:03:18.174623Z",
     "first_pending_at": 1796259798.174636,
     "last_progress_at": 1796259798.3533578,
-    "attempts_without_progress": 110,
+    "attempts_without_progress": 111,
     "encrypted_detail": {
       "v": 1,
       "iv": "nT9u9URq0cl0sGk9",
@@ -2502,7 +2502,7 @@
     "observed_at": "2026-12-03T05:02:03.789499Z",
     "first_pending_at": 1796274123.7895193,
     "last_progress_at": 1796274125.9964168,
-    "attempts_without_progress": 102,
+    "attempts_without_progress": 103,
     "encrypted_detail": {
       "v": 1,
       "iv": "GfjYmoRUNTdyVdvs",
@@ -2537,7 +2537,7 @@
     "observed_at": "2026-12-03T06:01:45.653112Z",
     "first_pending_at": 1796277705.6531322,
     "last_progress_at": 1796277710.8340254,
-    "attempts_without_progress": 100,
+    "attempts_without_progress": 101,
     "encrypted_detail": {
       "v": 1,
       "iv": "GNhfoTUcK6cJjDEv",
@@ -2572,7 +2572,7 @@
     "observed_at": "2026-12-03T06:01:50.841814Z",
     "first_pending_at": 1796277710.841835,
     "last_progress_at": 1796277779.131039,
-    "attempts_without_progress": 99,
+    "attempts_without_progress": 100,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2607,7 +2607,7 @@
     "observed_at": "2026-12-03T10:01:59.891464Z",
     "first_pending_at": 1796292119.891482,
     "last_progress_at": 1796292181.2496662,
-    "attempts_without_progress": 91,
+    "attempts_without_progress": 92,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2642,7 +2642,7 @@
     "observed_at": "2026-12-03T15:02:36.013095Z",
     "first_pending_at": 1796310156.0131145,
     "last_progress_at": 1796310204.0809076,
-    "attempts_without_progress": 81,
+    "attempts_without_progress": 82,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2677,7 +2677,7 @@
     "observed_at": "2026-12-04T00:01:53.824803Z",
     "first_pending_at": 1796342513.824818,
     "last_progress_at": 1796342513.9996898,
-    "attempts_without_progress": 64,
+    "attempts_without_progress": 65,
     "encrypted_detail": {
       "v": 1,
       "iv": "+wVw2N2QpO3BbT2A",
@@ -2712,7 +2712,7 @@
     "observed_at": "2026-12-04T08:02:00.009191Z",
     "first_pending_at": 1796371320.0092113,
     "last_progress_at": 1796371323.5555198,
-    "attempts_without_progress": 48,
+    "attempts_without_progress": 49,
     "encrypted_detail": {
       "v": 1,
       "iv": "tYDNnxZ6TKybZRHf",
@@ -2747,7 +2747,7 @@
     "observed_at": "2026-12-04T11:01:53.022812Z",
     "first_pending_at": 1796382113.0228295,
     "last_progress_at": 1796382113.2132041,
-    "attempts_without_progress": 42,
+    "attempts_without_progress": 43,
     "encrypted_detail": {
       "v": 1,
       "iv": "w7hGq8x0HqigEygI",
@@ -2782,7 +2782,7 @@
     "observed_at": "2026-12-04T11:01:53.221187Z",
     "first_pending_at": 1796382113.2212076,
     "last_progress_at": 1796382113.271515,
-    "attempts_without_progress": 42,
+    "attempts_without_progress": 43,
     "encrypted_detail": {
       "v": 1,
       "iv": "KaNwFiiDXljlUXzo",
@@ -2817,7 +2817,7 @@
     "observed_at": "2026-12-04T17:02:02.956763Z",
     "first_pending_at": 1796403722.9567828,
     "last_progress_at": 1796403723.2916377,
-    "attempts_without_progress": 30,
+    "attempts_without_progress": 31,
     "encrypted_detail": {
       "v": 1,
       "iv": "NnqbEiWkvQEmwLrN",
@@ -2852,7 +2852,7 @@
     "observed_at": "2026-12-04T18:02:10.761322Z",
     "first_pending_at": 1796407330.7613375,
     "last_progress_at": 1796407396.137357,
-    "attempts_without_progress": 27,
+    "attempts_without_progress": 28,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2887,7 +2887,7 @@
     "observed_at": "2026-12-04T18:02:10.765655Z",
     "first_pending_at": 1796407330.7656631,
     "last_progress_at": 1796407396.9278584,
-    "attempts_without_progress": 27,
+    "attempts_without_progress": 28,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2922,7 +2922,7 @@
     "observed_at": "2026-12-04T18:02:10.769424Z",
     "first_pending_at": 1796407330.7694309,
     "last_progress_at": 1796407398.3284237,
-    "attempts_without_progress": 27,
+    "attempts_without_progress": 28,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -2957,7 +2957,7 @@
     "observed_at": "2026-12-04T20:01:51.882670Z",
     "first_pending_at": 1796414511.8826897,
     "last_progress_at": 1796414514.288596,
-    "attempts_without_progress": 24,
+    "attempts_without_progress": 25,
     "encrypted_detail": {
       "v": 1,
       "iv": "hgo1nb4HVq5CKzza",
@@ -2992,7 +2992,7 @@
     "observed_at": "2026-12-04T22:02:22.155591Z",
     "first_pending_at": 1796421742.1556098,
     "last_progress_at": 1796421802.017536,
-    "attempts_without_progress": 19,
+    "attempts_without_progress": 20,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -3027,7 +3027,7 @@
     "observed_at": "2026-12-04T23:02:07.835556Z",
     "first_pending_at": 1796425327.8355734,
     "last_progress_at": 1796425327.9850051,
-    "attempts_without_progress": 18,
+    "attempts_without_progress": 19,
     "encrypted_detail": {
       "v": 1,
       "iv": "AO9Pmp4GMcluuNA9",
@@ -3062,7 +3062,7 @@
     "observed_at": "2026-12-05T02:02:14.720811Z",
     "first_pending_at": 1796436134.7208269,
     "last_progress_at": 1796436196.3129845,
-    "attempts_without_progress": 11,
+    "attempts_without_progress": 12,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -3097,7 +3097,7 @@
     "observed_at": "2026-12-05T02:02:14.727841Z",
     "first_pending_at": 1796436134.7278585,
     "last_progress_at": 1796436197.1257951,
-    "attempts_without_progress": 11,
+    "attempts_without_progress": 12,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -3132,7 +3132,7 @@
     "observed_at": "2026-12-05T05:01:51.946972Z",
     "first_pending_at": 1796446911.9469864,
     "last_progress_at": 1796446912.2480001,
-    "attempts_without_progress": 6,
+    "attempts_without_progress": 7,
     "encrypted_detail": {
       "v": 1,
       "iv": "RMs8hIjll66ccyEM",
@@ -3167,7 +3167,7 @@
     "observed_at": "2026-12-05T07:01:58.685010Z",
     "first_pending_at": 1796454118.6850247,
     "last_progress_at": 1796454118.8600302,
-    "attempts_without_progress": 2,
+    "attempts_without_progress": 3,
     "encrypted_detail": {
       "v": 1,
       "iv": "rfqExD8R0ZrvUJC5",
@@ -3202,7 +3202,7 @@
     "observed_at": "2026-12-05T07:01:58.867306Z",
     "first_pending_at": 1796454118.8673215,
     "last_progress_at": 1796454118.9058034,
-    "attempts_without_progress": 2,
+    "attempts_without_progress": 3,
     "encrypted_detail": {
       "v": 1,
       "iv": "TSlZxoXNsdJdLVoh",
@@ -3237,12 +3237,21 @@
     "observed_at": "2026-12-05T08:01:36.900717Z",
     "first_pending_at": 1796457696.900731,
     "last_progress_at": 1796457697.1308932,
-    "attempts_without_progress": 0,
+    "attempts_without_progress": 1,
     "encrypted_detail": {
       "v": 1,
       "iv": "gryEk0r8eG4h0hvd",
       "tag": "E2YhhEYZ3CNS5rb9/Vn3Rw==",
       "ciphertext": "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"
-    }
+    },
+    "work_errors": [
+      {
+        "component": "private_archive_write",
+        "category": "invalid_record_or_ciphertext",
+        "retryable": false,
+        "exception_type": "ValueError"
+      }
+    ],
+    "last_error": "invalid_record_or_ciphertext"
   }
 }
