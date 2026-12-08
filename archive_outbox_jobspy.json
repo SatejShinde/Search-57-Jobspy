@@ -3568,5 +3568,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "3c4560c2eff672349dcb48f139bdbc36153788309dd0ce4bb0ad85d103c71c58": {
+    "record": {
+      "collector": "jobspy",
+      "company": "KLA",
+      "title": "Electrical Engineering Intern",
+      "location": "Milpitas, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4496828112",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4496828112",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-08T00:01:58.161473Z",
+    "first_pending_at": 1796688118.161486,
+    "last_progress_at": 1796688118.161486,
+    "attempts_without_progress": 0
   }
 }
