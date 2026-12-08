@@ -3848,5 +3848,45 @@
       "tag": "gQBhWD9cM329D0wTixecRA==",
       "ciphertext": "zGmMaN8Kln+R5Ttaiiiv5SK1cj1c0CaEGTqactr2xphUCZRQVzqXC16ET8+bIC9UxeSV/5rHsIoVV3Rq47w0iZ/1/pBsRXHgFpaXoe5KrAehSWsO32U3eDkW1Tu/fnydpdTJyMEjSpdft66d9eBvBsZM6PojfxD2qznzOHSIl4pmrUyL"
     }
+  },
+  "4761ac5cbbec8f2a343e4a2ef498e07480c7d0e2ae2d95bdce97adde0e67a980": {
+    "record": {
+      "collector": "jobspy",
+      "company": "HRL Laboratories, LLC",
+      "title": "GNC Embedded Software Engineer Co-Op/Intern",
+      "location": "Malibu, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4500018846",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4500018846",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-08T20:02:28.719261Z",
+    "first_pending_at": 1796760148.7192793,
+    "last_progress_at": 1796760148.7192793,
+    "attempts_without_progress": 0
+  },
+  "82d9af691073914b90638fd7bf6e2b2dd8dca24012e31c6e7f22658ed42797ef": {
+    "record": {
+      "collector": "jobspy",
+      "company": "MKS Inc.",
+      "title": "2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556)",
+      "location": "Milpitas, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498652596",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498652596",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-08T20:02:28.731539Z",
+    "first_pending_at": 1796760148.7315547,
+    "last_progress_at": 1796760148.7315547,
+    "attempts_without_progress": 0
   }
 }
