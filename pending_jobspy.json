@@ -1,1 +1,22 @@
-{}
+{
+  "s57_db8288aa156f9347daecd62c5ef7b60d": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Code Metal",
+      "title": "Research Intern (Formal Methods)",
+      "location": "Boston, MA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497585080",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497585080",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
