@@ -1,1 +1,42 @@
-{}
+{
+  "s57_b97f3c19a851ccf61053995e76731ce4": {
+    "record": {
+      "collector": "jobspy",
+      "company": "10x Genomics",
+      "title": "Electrical Engineering Intern",
+      "location": "Pleasanton, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499351382",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499351382",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_78c0d485b92c8c4e5ca16027ed30eeeb": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Embodied AI Intern, Advanced Manufacturing (Reality Labs)",
+      "location": "Seattle, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497959260",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497959260",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
