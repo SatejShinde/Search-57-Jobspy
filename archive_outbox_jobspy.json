@@ -4058,5 +4058,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "94b90c6ea70abb46469f81d37c788cfa1c2264f63b0a601665df82ae557109ea": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Scout AI",
+      "title": "Embedded Software Engineer Intern (Summer 2027)",
+      "location": "Sunnyvale, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4500087853",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4500087853",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-09T05:01:54.934133Z",
+    "first_pending_at": 1796792514.9341466,
+    "last_progress_at": 1796792514.9341466,
+    "attempts_without_progress": 0
   }
 }
