@@ -4408,5 +4408,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "57bb2f18ac0d1d6c3bce35f8de281dc92760e7bc1cbba68e09c20deb5d5c1ced": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Eye Tracking and Health (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497995489",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497995489",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-09T18:02:14.796359Z",
+    "first_pending_at": 1796839334.796377,
+    "last_progress_at": 1796839334.796377,
+    "attempts_without_progress": 0
+  },
+  "126cc90c0e33e7346599f13e87394db3197236373cba9b1f02d17c90b4caede9": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Soft Materials for Robotic Skins and Wearables (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4497985894",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4497985894",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-09T18:02:14.805723Z",
+    "first_pending_at": 1796839334.8057346,
+    "last_progress_at": 1796839334.8057346,
+    "attempts_without_progress": 0
   }
 }
