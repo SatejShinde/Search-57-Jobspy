@@ -1,1 +1,42 @@
-{}
+{
+  "s57_0e5832092a00a964d1cce5bd71d1a211": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Sandisk",
+      "title": "Engineering Intern – AI, Firmware & Automation",
+      "location": "Irvine, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4500224386",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4500224386",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_161e87b57699d501166160f504fda5b6": {
+    "record": {
+      "collector": "jobspy",
+      "company": "SPX Technologies",
+      "title": "Intern, Embedded Software Engineer",
+      "location": "Fremont, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499439151",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499439151",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
