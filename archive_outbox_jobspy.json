@@ -5738,5 +5738,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "06aca853e96e922050d5ad557f7d0fc3743e390f087756863fa6472199e3059a": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Optical System Researcher (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498768313",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498768313",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-10T19:02:09.851795Z",
+    "first_pending_at": 1796929329.8518116,
+    "last_progress_at": 1796929329.8518116,
+    "attempts_without_progress": 0
   }
 }
