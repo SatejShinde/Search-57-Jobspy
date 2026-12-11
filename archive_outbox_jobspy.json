@@ -6158,5 +6158,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "c79ac842e413b51d814b0a476e21bad6e1e99abd396bf22771cb87ba9722bb4c": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Display Optics & Photonics (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499116422",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499116422",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-11T09:02:01.758080Z",
+    "first_pending_at": 1796979721.758095,
+    "last_progress_at": 1796979721.758095,
+    "attempts_without_progress": 0
+  },
+  "a92f7ac63cd2eb4b919aceb7cf7ae05684e2f11a61deaa10bf52e38406e0e2cb": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Optical Design and Fabrication (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499109706",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499109706",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-11T09:02:01.775774Z",
+    "first_pending_at": 1796979721.7757864,
+    "last_progress_at": 1796979721.7757864,
+    "attempts_without_progress": 0
   }
 }
