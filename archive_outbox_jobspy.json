@@ -6473,5 +6473,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "58fb89de20eecf6c7e998cae56d06f122ef4b50ea6703b14bb48c4b15050ffe3": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Machine Perception for Input and Interaction (PhD)",
+      "location": "Menlo Park, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499558394",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499558394",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-12T12:02:24.925710Z",
+    "first_pending_at": 1797076944.92573,
+    "last_progress_at": 1797076944.92573,
+    "attempts_without_progress": 0
+  },
+  "8e3a9786aae9666d81301f2fbda3e95af0b1b2a7a8de072e5e872530c341687a": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Machine Perception for Input and Interaction (PhD)",
+      "location": "Burlingame, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499559329",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499559329",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-12T12:02:24.944729Z",
+    "first_pending_at": 1797076944.944746,
+    "last_progress_at": 1797076944.944746,
+    "attempts_without_progress": 0
   }
 }
