@@ -13,7 +13,7 @@
       "direct_url": "",
       "score": 5
     },
-    "alert_sent": false,
+    "alert_sent": true,
     "want_description": true,
     "attempts": 0,
     "acks": {},
@@ -24,7 +24,8 @@
       "tag": "bVOSnV3+XCoTEAv10ockcQ==",
       "ciphertext": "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"
     },
-    "listing_run_id": "49037663463"
+    "listing_run_id": "49037663463",
+    "alert_message_id": 28975
   },
   "s57_293a38b6394085c10a5aab2d980db5d2": {
     "record": {
@@ -40,10 +41,11 @@
       "direct_url": "",
       "score": 0
     },
-    "alert_sent": false,
+    "alert_sent": true,
     "want_description": true,
     "attempts": 0,
     "acks": {},
-    "last_attempt": 0
+    "last_attempt": 0,
+    "alert_message_id": 28976
   }
 }
