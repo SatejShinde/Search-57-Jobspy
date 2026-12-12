@@ -6333,5 +6333,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "a06dc981d273ab93aafdd773e4755338ee8fd3d63646add037f95aaa1139f518": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Actuation Materials & Devices (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499140733",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499140733",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-12T02:02:11.671410Z",
+    "first_pending_at": 1797040931.6714292,
+    "last_progress_at": 1797040931.6714292,
+    "attempts_without_progress": 0
+  },
+  "035bbbbe90505f6263c2035350ace09b7f4e97dcbdb6aacee46d0375c95e4d6d": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Image Sensor Design and Characterization (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4499127030",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4499127030",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-12T02:02:11.685077Z",
+    "first_pending_at": 1797040931.6850913,
+    "last_progress_at": 1797040931.6850913,
+    "attempts_without_progress": 0
   }
 }
