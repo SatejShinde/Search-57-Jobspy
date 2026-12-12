@@ -6543,5 +6543,25 @@
       "tag": "5oeYr3Y017Nem5HXjC6YDw==",
       "ciphertext": "GWjnVSp6q8bEnbuxCjCQGrdWUOpR9RyYg+qL1FQCaArp3eUl/0jqqoLPprGYPRoIBb5FoSVZYYB6tlHMmH146wJ63dA/haPySeHfzFXjdjvOgZ3taTbplTy7zt3s3BjyAlzQdhNr8jaF4W7IfkxB9Hlce1cxj8ZM1XcCIOWxDb1Vu5U5"
     }
+  },
+  "808d8a6957910030ebf478741af07d6d830e98b60ee35bbe2d61789ee5301d1e": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Atoms",
+      "title": "Electrical Engineering Intern",
+      "location": "San Francisco, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4500518856",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4500518856",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-12T14:01:55.994597Z",
+    "first_pending_at": 1797084115.9946146,
+    "last_progress_at": 1797084115.9946146,
+    "attempts_without_progress": 0
   }
 }
