@@ -6788,5 +6788,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "f9634dcdb239f48426b132f12af14e5baa79d229ec87fd49dcc93a05c6bd7751": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Xscape Photonics Inc",
+      "title": "Firmware Devlopment Internship",
+      "location": "Santa Clara County, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502204683",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502204683",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-14T21:02:20.105155Z",
+    "first_pending_at": 1797282140.1051717,
+    "last_progress_at": 1797282140.1051717,
+    "attempts_without_progress": 0
   }
 }
