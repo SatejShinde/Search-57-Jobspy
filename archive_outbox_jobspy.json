@@ -7208,5 +7208,65 @@
       "tag": "lxqu6NKYJxg3eFLyqhtZIA==",
       "ciphertext": "e7y+JGYL0wMTmA5m+U/6iYZ2CT8szEsHybyDJJ1Mzyx46M0BXIsr23rvb3Fn9G6hPN28B7FkK9BA8FBp+wW9a5qM7Q9r0ubVohAZgtQEcVCP3MYZuEjKR/qwc4O/HIIQ/3b/gs34yMaJS7shxkaPHvYMmKQXmPenSB8r94YQ1PE2pjXb"
     }
+  },
+  "c0dfc7e384a0c8c1e923afb0f3fa57ac7db20f5cc9a04466c162a798826d8f51": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Castelion",
+      "title": "Embedded Software Engineering Intern - Spring/Summer 2027",
+      "location": "Torrance, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4468299424",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4468299424",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-16T02:04:26.065258Z",
+    "first_pending_at": 1797386666.0652757,
+    "last_progress_at": 1797386666.0652757,
+    "attempts_without_progress": 0
+  },
+  "9b75dc156339d7c6f07fa03fc03005feed3d8e9ca3e44b1ee34df7f0a7b563d7": {
+    "record": {
+      "collector": "jobspy",
+      "company": "nLIGHT, Inc.",
+      "title": "Electrical Engineering Intern",
+      "location": "Camas, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502773648",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502773648",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-16T02:04:26.084474Z",
+    "first_pending_at": 1797386666.0844908,
+    "last_progress_at": 1797386666.0844908,
+    "attempts_without_progress": 0
+  },
+  "19e455e2ea209efce7aefe61827c94470462747648dc6f7e0f27ea43d9f80812": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Keysight Technologies",
+      "title": "R&D Hardware Engineering Internship",
+      "location": "Santa Clara, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4500350296",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4500350296",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-16T02:04:26.102581Z",
+    "first_pending_at": 1797386666.102595,
+    "last_progress_at": 1797386666.102595,
+    "attempts_without_progress": 0
   }
 }
