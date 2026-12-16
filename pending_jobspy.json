@@ -1,1 +1,69 @@
-{}
+{
+  "s57_3c1a4c3c65a62effb1f8c2695d185244": {
+    "record": {
+      "collector": "jobspy",
+      "company": "AeroVironment",
+      "title": "Electrical Engineering Intern",
+      "location": "Moorpark, CA, USA",
+      "platform": "indeed",
+      "jobspy_id": "in-ce85832cfc99b4f2",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.indeed.com/viewjob?jk=ce85832cfc99b4f2",
+      "direct_url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Electrical-Engineering-Intern_9633",
+      "score": 12
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "FfxTBJY3EiNuuXdV",
+      "tag": "CVOua+wlV65dqjsnVBGxhg==",
+      "ciphertext": "krohxHSTaFoDllfOjNoTne9IrsaiSnecGgA2iAKcjYnqPvb99kcqIlU3xMyfvyhPueLs2C4iQPpm3J2iEamvbzcqv9O9AUKO4JzKQtTV8t++wCJGox2YfsUoEK8WWI8scXAdhXLlt7F5mMrXYDQRX7NMWYPFq0wny8OdLkaL28kxONmYm09EgbI7TreX177ABKZxW81zXHyuuf5Zk2RzVeKbNcZX+NJ6gxfxYPp+XcWU/eIzi9z79xtmYzHwWzNl+VDFxZ9XJiiOjMLbLacdck/d8A8pDldPOESClk9rH+kbPBxaTGxFmz/LH4udVI42wa29H97pN4xh3psWFOg/8wo2CsjC+aBK0+LLx2147ZsBPhfz8Cctnt0zp248TAztl7VpYbm+lmblS2kc0sHHaJSMdqQW9dk7YmWbnhnsdpZAMLXU5oPga4mJWE/+Qn753NezIOKNDjDsJhbInaI6lBwlRKOhQdb20A5iEFNI7cpZmmlDhZM3pJumbn4SOqMNg+BCNReckOmjPcSgMC4NkQ5BZkENew3CGaYuyuV5LXXPpioA6SymZ13EblKQ9jscg6MHae0damu4fR0qQRcpeQ5fYLhRYAwE/PM3a5QxNRJulvIByhsf0YMBC6/Wd+aeodu5J4H5V6wCAtZAlcwrOE8dfp5txpwyXZDyv3OdfQpuYQepBRTPeqz3Xor5F2lK/vH9NEyDEPISge+GaOtHPbzDeAbgjbGtHrcVAmhqpd5tl9/3v06lxBwGTeBJfoM0OIQC5aRGJ1yR2JZzSXH74IpNfGndO494MzwXY0tt+HFImTpLdGzW9DUPwkJzqtZ0ztOyJFqX3GTfUr4fqa39cphFj07AioMS+VOqChuuZDX3xotIdAArP31UGnL7SD3i9LUPLHdqcqI+7mX4UOa+3myMsHutZ1jFGvPXaB+/dLWDbYPJePKWDzfSuJWdLtBtRASrcrjlHzqae98UdRePSQK8WLYMrKDF7Gh2HdBSENos23ulDy3QYTDK0Lcv9bdkZmxiVcrPCVQTuL8LAbpeSvMwHJUko9AoUPA2h5Vu+HeSIYPXHMR7gZ3ORENd1MBQsfB1xeD8ac5OhAH0jc/nlqHtoxf7/LmLd5ubXOgb5JMde28kHtYZuSj6yFzC3xYNM2RMP+Rn5MCc5O/+dqg2AGyVjzsjIW5gCwZ581XpF4a3e3Xia8k/plTebGQWVcQVeGZWIEW7uox0S+Tvn6Q0qTHb/zu853xpRKDp+NQbF+/OJJ+sMyJ7Crt9or+hYw8sacFlaO1Ld8/+rRWBGbrLrM82wnAaqXFhcqHm6X0wfoHH2R+O4tTupebvyg4SepVk1h9GWZZt1MCkTxL/lPomXVzJ72qkbxt9+0yydPUmcwUDNJJgKf2pyEEh93fpd/8CO7OB160EQ0p9cjXxvuHfqgAAB8Kh9UefQRQ1++tWYB0o8OgqNcnsPGpFj7t0YcarBGWWfUg0SU5E1P+c21saAbVZG+c5ZtWXqe+d3rhU9Si0oNiBGyZ+yKgZYLT0OvyRB1QdUBh9e0yhu8EPZfEWoabgHmeuSNu0pyz6p5zo78jI7ew6S3JhdpGPxXZzm73Ukq8i0vngTzQ3ptkKBPBQYzPSvmf07bZgwDL6Sdlp5Jx5jufKNnEdyW5heb6ifxaG3gfDRoeP9X12eDdWIkfii6M+WWhPcQ4UHCxfnPXhH6UjYQ34KwuQklHSIxnQJ/hVdy1BlI2RAMETOzYmBDLzC3cnxshS/Tma6RabbYotubK33q8mb1QjkfAFFU1UCrGS/9jAA6hprwXGZjMylfKrqubgj6v1pIYmhZGe8I/TYLwr1YivqvPFgNJ5OHMfC/he1ng/WB68cWH9diILiHrNpiF90AeBqD8VOe97alTlU7lR95Xi9BdBuD6NqxBbJoS0zs1QNuGmksW+YicwHTT9ZOIPX/zmFYRRTxnkFPoyk0o30IUxmAYQ0ZePVVEJEpNkppjA+x0SYNaL9ulGFZRLBlAJRq1sGk7IDhvnSrQcuuzYdz+O1kp4D9zxGJur5aJlw8GQnKCSnfOj1oE6Vwrxgo65rYa+GorWAY0D4OPOaXPzrhp0Jiym74D7O6pXC+IouNbGePkWxjNlig37AEs3K5ZIUMyyuuIokeclRcZYt8pePLxsKwArx+TFMIU1TDIjIjA0tRPM3ViPMHYG7hRfBwfOhBGdP5NyifMbbqRxSxtRjJHdax4ZLEeDKYAbfGsTb4gdW3S7h63d8LM1Av2odzZwyUSW8/BCg1agIiXbAlzTclLrgZCZyo0nZLKdxUj+UJfPFI/PVgEmPtlOM9/i9/vhSht4oZkPqaSVovvAF1TneBEsI2ARKs87cZc8mRG12Z1fgFarGLe3c5/H9xO0fCsrQhgqaSwGauugrkFPnfVLU4fdeE+LjuEBcprsxJE5PYQ4mfJUG8xdZc5Q/IHfJaZ6woer3tWLLuCNuj1nvh2TKlK5/X7Jx0m7Gjb/wdy56Cg7uy5ADUoXIoXvfaAD27RKxhtO/02+06eNojYIwNk5LOfpabhcy0vpxzpHPlctBy16Tz5BIUza7CEiCE+lRsnNp0x9Wn75fqsusQR0IkOiImX8HimQsaUrdUt0JIyAnRER4oFXW9Yrsl9GOKfP+o6B7mVqMgdPdwcEKILnnv63j6PFhmLTrvEdaG2rtxoUf6oxQ9dVw3vQPmvGP7UDoQFLG1t/Cztc3dtYgxisaU7vHKKQGglxemtex1Yb94BJV2TakSEl1j/vn9qsQLUTYkzVfUvtk/KFSpsmCjXJNLQfGb1SnVHEbLb3yAdBJ6Cm3QhD9SSFTbMlVXmKBotv9Gkc0XZrZ2OCcD4X/6vmiaeY43mlOehgv901x48imh0cmCv1C7g/XmMkZ9k8riLD3eToJ2H+L4bvTK7+4rWWYYBCfd8tXDJT6sEkSgvWgqeYdCYACXFETiU8Z2bRAHzhDRj2KtXRFK4YyiytgybL1xubcrfowH/PH4rw+LCGG3GTMoxS4qtE0aIdREWGgLBc2Yxtc6O+TiRss3jRzbVfHuvnbIflCzVQskv0a7NcBNrAvnLoCz3B2auxcdik577HzJRqKCUbHAfXf4Df3EKbaEaL99KXDy0UZUsWGFN3Basu5ZwNUMpysWocFY7sFzkHOocmg5PtMo8JeWuFXkLo00s3GrHMecvC7+XRqyTjry15ZFkhE3XxFx4r5W6SVYEgX3WYOv850dlCYQmLyGS/O3cjhXuYpgyFGkk/bs6hzh4f4O8b7nDN8mnlh8SRwvBU2chyXEsWC4vhEEAy0+COq9sYkxLabV7th9LH8mv/aiiqqTdC5lrWlBtuJHkaHbNUJ1Kb8SOx+acEyKYkJe+oPxEBY8qEb4I+lC3pwoutjsGySJf0G+VmgYwo53tGXHEt2/uesdpm8/2BGr8bKtxIglrR9Xc4bZ2RFTbJp1aPSPAFxdPsAFwddLHWc0oO2ZyqOdT4eEWWG+tZw5N4yU19ZhNRzWEYVi16CM8eMgFbDq28GGkkHD3mWvQGsmoE2Qf4yS9d2NB4WgCUbS7u4UeH5gue18HjcwSnX7820sagYiIYHg8fSl3G/g6ckCynDeR+jOeTycWQfkEdwIGZS0qnqj6g03NRFBwKi48B59BWQn/ELwqJkTG2BL67uSR4yZ5AOQt7jPbuGh/d92fad/lbavR8c7ImSjdGHt0lNBxX2BSLd8yBVD2yJ4aowcZLm4HMOKe8Ltvcffg15yek1AqJA1Z39zCb25Vsz6XPu48BBf6vdKIQratT1BE40YaoKIruWH7Km/Wbeu3BcQDMU5++onDtViG/jLTceKsfqnfkJCWrEE9yytdL/PxIoaxhjmoNY7SXws1LDg7pQ9PW2XFagxr3o5Ma62WRNr1EPq78fEN3v90onUjMzCOeIeXHiptQ3MjyztoyyPJ+7Y/pUvdd399Vego4pDram74/N28cnAyocWTgKgVyC0dXfFVBlKkcN002IoSIg8XNajbHTBsDT1GAvQZyoPzj7f8qwZNUMXPlT3GPaxU4cvM/RQ5er/IZsKSoAdWxbQqRWnrCRRwIRJiBx1Us7OdgsDgbByPvT6lVQSGGa2ABNMWxvnlsmcoAL9xkHSVXo0kT3v0MDudaVS+ZpH2P2thTAfoX0HJgExUc8/dYgC0P9rfUv4kyXj4+NbDmaXUhY8pS9DmZinxuGPbyEGX6v6nGiS9hSSuuU913GogC+fu/hxcQqdAiMnxc3oI55Rpbo2Sk3vJkEV1KNjrOLyIWCjNthWJ6EVR+i6M7ognuh1E27DBp8B7EUPC3jDqN40kZ1UkESVL524/fb2kfyVEn8cCQrFcTLltKzHnZtejzeyN8+lcG0RWzraFqeMJNZVx/Uzh2G6V5JYd0EgSezsGG5jaHxcJtUdJdxiMd9Rk6XIR156dqdg1oMrUntys0NQJZTMz3/fATQE8I2gc3pcgvFsBt78cvOk8/ET01clQ/TO/1el5ADvVFQwWBasBypVZNSTpC98wAPG0/P5ul+fLv/aihJAaYekBtQ0a2IsgLmV7B6FW7oKB2N7znjN26fTPXTvHyIwB6IDuyYbOuolW1je7zuZVpiXVGzzFqLnJEE9wkvi8wzDfFUI0qcgTQxeO6tkOq7cJ2yTvbm3rT3iLJi6aW1FrATa6SGvK+WHy4SqE22vPIOVP4qp2eNmun0QDbFY2hFcY+1cnpWXRrORzy2GH9/Lff8yXk66Dg4ID+v+IfM01wpiX6ZQc8swKo/dNGmXctH3l3PojkfUC19LMm7oqBpBHtVfapFGDXi/Q9njtBhx2owPLCgP9KT4lKyYXOQd1j3be2PUijPrsh1g5uzCHUX4WBoEGzt4XUbHgL5/fRDiwQ6CZ1SMLvK0EHDkKU9xUxE0uuePAny4jkrrjRtWCIv/W6rUss8f3fu0RXn5NjLpmLwsFPEfjqMtDc+g47VmK6IqHl/JAyYSDI6WszQdOqlcISyV3s8DLFFeszA62l4/yJrGW+8Ch/+zu6MzdaHBgEza5s9U2FwFyvHUYTpbY7f73Ko2pHNXLpGtBKisa2Esfrs+AdyUaSTV5KJFz8c7KysL8grjzy8Hh3oZbX9OQASj9rsXrMSmHu9wpDWNzYQCcK6hn72UayGBhnWeoKr5RDwnq03J+fCNEHM4f/WLhybq7jyqF5BSVcVHWTHWcrWDfRq2FR01m1BRzOy7cJ8E0BktjI5HSZ0/gWRWJfR6zk+5GjMCty9tSktV42vd/g/ueLCJBK6I9WVwstRKfVAEiEzz7WeIbITgzrX8zpA3sjrKYNyJDCTHGgK3YmNiBo+VbZXM2ufQPUHxtlgL5I5jIG8YhNRqA/jU6ZmBuydzYPejf698PIP05MshWNFaFFUh5vtSe2bQRIRQdJ3b3FWl51IhaVvskJiCFcpX0DMQH/5Eday4wnOPnp369jJlzGQ63Q0L9Bsa3ppTr0Au9NFJuzv7/115yKdqUlG382kk20vPmy5QgYvsv5cHrQVxYpKe6awBTx3vapAXd+VBTYJIT8dVXMDj6TOVfSbx9eG3DImtF+vvQcFsXC9CeiqICfVnkFPMMCZl/GNd6JvPLrpGN5uUpKlvHucZFKd+O3gTI7sW81xeUptBq+MnHKXHojtK+7PwVa7wNdtJtvBkZvQF9Q+xVQ3ktlhO+5wFzACtiqsfeRxmWB1bJPdPEZ0ha2QjbD3qaEUbDf0kcD5Xf17JO9OumhPOKHs+eHe+m9Zz4kaHFcPcKv94XSKVvBVOC4SSbCL7rKoNYHXkcCEqff9O5m8pK178k++AGECb/e3jSUqKhuIlu5CND1+c5Gee2aNaIJM7y2fJn8GBTRyZf3KHIzmiAw7zqbo9+PooixxshxlTiNEfUEPcJCeAT1chEjc6iDv5NUfwncxddrHKvMHltbTtIgD9BPmEcKNQBL7pO22r/FPJxyy5s0vigc2Z4AyuMvryhkd7DsNxQxoO8u/TipWZIXWSzLhD/DGwbAPyjeQU63z91bdbB66vxXuXAP1AVvU6EQbew+Zn5u3+QJ43F+VZEKU/x/h7WN6ZsE8ORZn0Th/gpuWpQKUeYXAWhuGc/kGOI2tEWNEAPo1z1J1OCf3gkgq1XV8QBwBL34EtJ9hdTBm7jHukEcV/WFBH06qd+EZYjgu+OekKGmZNbdkoNRMxo0g6qpoh0frwlNXNVPghR6irhB1q6/zZQ7bA5xvedKS0cJaFRJUXUqLf+IEtZEFJBSfe94a2+qm9zCGQQP7jItnJKI/9bGakso3vLZLXCY1TsjVcqCTLWdra9u4VL9O9YJ4UVq7a/IzOxoHZAle4TAhcjxnioH9jVY+Qmg/nvB4WwrEzO4TEmoPtJD2J57KqTzehMNbT5K+Y7Ng6Qt2B30yJbgOpUKfUdl0HBYwj1HY1W2gX6Ulz1KbMRstufXTooXRiLHWb1v409qYHVrqzRPgleM38iPmcQlvyxUHsIBcTTm/w/fE+5ptqJTCZtbNODWbvmMfFVvLyBVdzLwDxd1R8GVOXqZbKOEWyVMJ5m//kaYsSC11oHO4td5AT1bqqIOb74YOFUyeqtXrxILekE78i7tYg6Ow3txzQgHX5G3/gSzocJliUnm21nFkl6GVxu8IpMCWrXhox2f2YS6YoknBPJgurD0l1nIlU+F03b4xhMyHJrattDtlPqx/AMaToBQitcCdW/Goma4l8TW1vDZKhN+7mnzxIvYBnVMgUzt2lpLFkKsJZplUhnLAW5fA2tV+BBgWieTXuXLtmQmXXH+p5pvJEVzkZ3+zXrPaGUy5wYT/ixj5HsTsYoRAKmZcU0zQpKpfZEtv/vacxykGVfz9iKusZzv0LnhJjclRB9nIgxJk20AO1K4jH/wZRBXHvoCCiy9ZXgZJVW1fmYMK0s/jOaEHxtyOpswLlhfUuZMd4cyQBaqxaJfDSOyroEniXjMZSOBr6A7FZKJLKWBDMhtGVYsBqA3m5rtgZ9w4XvlYBebzKjKLaitfarSbKiQ8xG5qMm63kyEcQ144g3eFQE6gyw+w3YIADlUirow8Oy3Ufi75PSDm/UwbVym+BRxVTvvM2YXlAWA6DAZixhBcs+/a5DtJercSSRwETy3FvlhEPL05ePPGBh7jLQ6zmiIhosapoE1El0YxjNu3RNwLSLwm3+7a4jX1GXUiUknlt9NogCDZ/ObEBYgW1uShxKgxS5W4+Kk28iuv8TtZLWLFMKXJp+TMTNX9K4uK+wvH/GPlYm63n3LDLwJMEaBSGKRbPg5FwZJ2RKhRJbtWB+fm9lu4G3bnbEAAAHw7+krcoCkPXDxfqQG+iJjFD/0QpZxAS+9tKKtkHR/C1SkIMryHo9Key48OFAVlYSepwK30RPX2BsKQ9dj4bEnem/lUqek1m19hBu+a05K7fy/QJF4cVHf4GJ6BjJyvPMqU3jJUsos6bbS4BxJloLoSB/MJU+yC4AuX9WyK6P3wGa3N/a0Y4f3Bbc6IbmJoFV0oxnGFcq7L0561b55JT66dbpkXeM8sA3nPGUmUPZEHmCshiFDkK1xQt2sP9i+w/atAIwTK5GrVMCuZQ8a8jxjcF8O3m/wDDz9do3nFBIwBlcTh11Dmg9aitQi+yLaUJZBeAlsBEqGn4veulOcRQscTXPpYxZH/vRN/Ph1SznrRqssZSu/yHU/xvYWfgFuWWfoiKtDFDtWqtV7M4wXVwwe7yGaTphBgHfF5JhnSHPYXRXrTptBeUz/t66LC8MvSWJUZ+LdeYT8G5yZwET+eMr8hSHvNPNpq94dhAYUL+sxLN77smuZcgwdXkECj9MaX7JGoTpYEy8ND7qRIErIKqPj5b5B/X5V37gKurjI8ooWZ8vcmbrTK2YsCehekf1n4TYGuEQS1xMNehxq0sQbtAV0/pp/1N0Q3yxR30NVL8aycPZpgGHic+6kk8Tf7Pir1CMryMuGzTICo20JVVOQ7AR6ou4DXbdoyBQRTuDUkf/EDJ+pUwOjQf07AMI6GNpO/fFgjRbjwssLhfSdwA9WQLIxiGL4l77S0EwLbk2haZZ10w64PR+/DkR5m9ewDCMY9NB3AubxUZ0NNZivapVrYopK0rhQXrzqm8N6FIAiMWMfoZsF5sg8XYkxkM4WL23avQBrJXgxFV8ddoYQzZFEh0/SfcvRCxKy2WX8gPobeL8E0AF1iQlY8Jw6tdCiVAu5bSEGL4tNLUOO2dc8pJ9h7wcZl8hh2TaFVq81+SDVQxxVu2pAVF6LcL+jYOWwhlRuXZ5tsNMyCGKnoYsIH0EEyrIWMLpPXiFEFeh0boq2xCeS689kxNv8GEPNGDcST3egEWO8YRaVdqtd9pWfFNrNzvY4T+KI3KaHuC9TKi5hKwAUT37JmUpU+pi4Ku7Hxt4MW6lMDtz/t0HjTQ2Mg/zG4+apwvnJ9y0nF/6x/pCaPnPwJCbd20p5TFdWjHTOj8wCOqwajBTTreVknhnrdX7DTTsvt6z2ifxjoambErPwfPNZt1QBvCX5BBrbH5B15nEGzSQ0Zw9nE2A7ZNxp0tnsORso+lqMxPLf0Tj98chdIYHiyAmwzeGpYBBbTyxe/WkXtS4LxJGlp64du2Ym+IFu+dZpFRxc389nXlmtXqaKqw6BRGpU+yNnyisgqAdRBdN8MaLp+gzKw9/0QQw5xkXAxSDYDz8dgqvrIO60xrLz6WOZeiCQAFEaS/S2IQ2+rsNlQ1Qc8GaU6IhR6jROo8uqO0WsrdzeAuMzRapI5zyR5g7vtVCtPpa2YfOzhjZCN97B1irJgaaP/V4agP9elV515yLsSkWTVALns5+seIsI8iGKCqi2onrD4zRKy+kgqqgpOX9J+07K5BkRyygJZnwK1YF5J7PTvSL2X1yO5t4RsTgxlwRmn+s0qH4MvtYgoxasm199g52iZPPuF0oYawPe9UKJOsjGaIVcbVx3dW98AT9woL2l7qJsB13RLqGB0ZKOeN5s3k62QEzI7guvLuL20cuvuUrBvoHMWGfcZ4JxLlDVqCjtfTiHivqbgFyX5/S78GCKhV0Mm+0+MaCK29dYXPqYAGPRaM5SheiSJS1oPO5cICHZ6/0JTczlFyVFi0ut47Pm2U3YOGQmO3rwXT6k6afWiRsiSkPgWKJi5clrHlUAPRwK659Cof/lQJAkeIEUFIrAvDj6acW2IZTaSyt/mCPQO1xFUIQiP5qjsVnrOyNADdN0ms8GKo3go5eX9+32xNwz6sE7Q5BQaGXthUJj8VJf8LjcBulCx+RnGvP8i+o7HkHBYE5s0m1+uMmrvdVEVhr95/Z2Aei3NXhPJP6T3r/ZcLqLU9DVWJv1mamshJFYK7PTbsvMTaKgGsi1BdzlnUR6zmhtjX491nRerUJNdAjDJpgQpXVSNTvbgH6o4TO7utqUtGwxLnvZxyJGO17kNj9DJaJcFSPhzMSGmqH+bSyiy3mjvA3PlH+zOqw2LNo0kPq6hfq06xTkBCDAci1TzDJChRc5P0G6tXQnPMwuOFDBqWOCKQwWCiGcF27jy0y7jFHrlUy4E5h/neZ0FduqMGFruu63ehhZxWNuh22NPWvFs3aNBGRuoHRcj5qAZPzYcnB6jG+Z6IaXvLvbiilmh8SFGoJak/9lF8JDkndo91Lj7kqp7YmlVPjKTYjQHb+LEmGyXbSOQiCJkaAnXpx8b2jEQ1GOo98gp3QECYTftZL3jSbUxEIRTIQ4DsBomcATIIwCchNkVVGmmssn4M/kVc70gA6CLtB5pszILt89a1RuXZT24LjQJfS1XuAttTcHT9Ke/sDAZmBmpUK2y1sKHm/w2aydrXJfeAAuJYkKYaE/HR7EaVSHDPWIaFPUPGHdog77UhpPU2QDS4tcHZIM4oYl/9nddQc6Qp1NsjXh4Pd3iM/0uXriX45KoTGY7lG+j1l54FvNwHAy00iiEA=="
+    },
+    "listing_run_id": "49679393956"
+  },
+  "s57_395c51624d149c1431231c00b0d4a8f7": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Shield",
+      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+      "location": "Seattle, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502783698",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502783698",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_da709807eb3bd185210f8bdd9df3abe3": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Northrop Grumman",
+      "title": "2027 Electrical Engineer Intern -McClellan CA",
+      "location": "McClellan Park, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502786763",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502786763",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
