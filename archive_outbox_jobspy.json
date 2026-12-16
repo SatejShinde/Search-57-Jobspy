@@ -7593,5 +7593,65 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "11c68c0b85689e12df8508b66530c9fc8f208569acbc71aa884612f47efef0cc": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Optical Engineering Intern — Display Systems Engineering, Reality Labs",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4501150863",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4501150863",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-16T15:02:43.015647Z",
+    "first_pending_at": 1797433363.015664,
+    "last_progress_at": 1797433363.015664,
+    "attempts_without_progress": 0
+  },
+  "cdb8a8f5c5a638a283f3f21de308d960299115e36a2080c9fb3ad5b8e4cffe34": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Optical Engineering Intern (PhD), AR Display Engines",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4501155680",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4501155680",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-16T15:02:43.038829Z",
+    "first_pending_at": 1797433363.0388439,
+    "last_progress_at": 1797433363.0388439,
+    "attempts_without_progress": 0
+  },
+  "310c500ef6d717238c4d8268057fca0cf277a3e7af8f744659e86939f71cb8a5": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Intern, Optical and Display Systems Research (PhD)",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4501158441",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4501158441",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-16T15:02:43.061586Z",
+    "first_pending_at": 1797433363.0616066,
+    "last_progress_at": 1797433363.0616066,
+    "attempts_without_progress": 0
   }
 }
