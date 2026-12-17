@@ -7838,5 +7838,25 @@
       "tag": "G2GK52DIzSTuo9FRSWXISQ==",
       "ciphertext": "0AXgPgHzGCZvCFcaiGdc9omQIHD3qCInQ6FRyvLvelKpay+EXEQPcxnkBhSf7AddeXNQ4PKy+anNPu/LTcxcTNrzJDLpVCwLhI7SY8q2mxw3nAT2o+VNUD4jfq7Xv/8l3AYnwAdkISjCnXELsbKgKrJ4dHPHiPT89d29kN8iTDihprGk"
     }
+  },
+  "b8b65af22a413dadf13a9fc3132c93cc4ade8af875a33d9c0b91dc371415bc87": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Neptune Medical",
+      "title": "FPGA & Embedded Vision Engineer Co-op",
+      "location": "Burlingame, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503258308",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503258308",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-17T00:02:19.017027Z",
+    "first_pending_at": 1797465739.0170467,
+    "last_progress_at": 1797465739.0170467,
+    "attempts_without_progress": 0
   }
 }
