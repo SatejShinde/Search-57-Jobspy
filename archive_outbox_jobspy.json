@@ -7873,5 +7873,25 @@
       "tag": "6otfmz8bl+L3NGGVJJfqkQ==",
       "ciphertext": "GOdjf18tmygz6Fu0wEd1EpK0/gKcZKghrMi1zI66ZO6vzXefgVNVbnjw6VKxSaYazef6nuRWDbugzIvju7sPN1DxsKcE4Wd+J6+ht8dx9ByC4nEQyyrVEbqM0Bt94kIWkpht9JlbdeM18AuPgaopFKcAqhI1kYK6FwQImalp9sZWu/bu"
     }
+  },
+  "9c09fd0f83dd60932d45f17b7ce1875cef7d45472ffe4e22e9a4705aa88341a0": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Intuitive Machines",
+      "title": "Intern, Electrical Hardware Engineering - Digital",
+      "location": "San Jose, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503296179",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503296179",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-17T02:01:40.948298Z",
+    "first_pending_at": 1797472900.9483292,
+    "last_progress_at": 1797472900.9483292,
+    "attempts_without_progress": 0
   }
 }
