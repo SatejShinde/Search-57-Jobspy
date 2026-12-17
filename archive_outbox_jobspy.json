@@ -8048,5 +8048,25 @@
       "tag": "ih9PVdvudc/PjXQxa0gc4g==",
       "ciphertext": "MytnqYJJ0nscc+O0LC0lwaQIzW2glMwzy3xU44ncVbY8yW9/lGTxCW7TzlBXCUUu5kf0GQoO6W+UVCbe9c1vFqxt1stwuU20+Rv74UbGBcuAJJ9tKAPvgShxx2aDFhWpQd6Wr9A++u3/S93VUizV2IaLSmaenLnLG6UsAUw8Zf0LctFh"
     }
+  },
+  "d9d704c0f1bd031d7eb80179cbc9af733d5bf37fb7819d990b566fc4141d39f4": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Intern, Machine Perception for Input and Interaction (PhD)",
+      "location": "Sunnyvale, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4501638769",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4501638769",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-17T06:01:56.980152Z",
+    "first_pending_at": 1797487316.9801698,
+    "last_progress_at": 1797487316.9801698,
+    "attempts_without_progress": 0
   }
 }
