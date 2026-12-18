@@ -1,1 +1,109 @@
-{}
+{
+  "s57_73a4b76fc2d47ee80d464737f83b4a91": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Corsair",
+      "title": "Test Automation Engineer Intern",
+      "location": "Milpitas, CA, USA",
+      "platform": "indeed",
+      "jobspy_id": "in-439e0fbcc004101c",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.indeed.com/viewjob?jk=439e0fbcc004101c",
+      "direct_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/9074",
+      "score": 5
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "Z9ai3Dx1PIZQaHPI",
+      "tag": "1zYmAAHWLe2E41Tl1JLD1w==",
+      "ciphertext": "jbSoP78mNF3ufKwcFdSkU3DbsaLTqEc2IOzJqJVbdBegykJtVhHoBrkbJHmnYXab5uweH57rHEKB7wJVGwslIYutEirWQPQpon4VM/MToPxDbJWsxnYJYxvPJumF3L+au/pc4yd3EYR/MT6XT7NgmOV0fBXgzf7IEVS5YKweDo/sjZrGBrxIFCNFmKxVO8CcZ8G8s+EIBNsD0o/Fzoh+BmNqn527h/8g92MZUQeAOfU5lI6hiExnqywOQmrqPWaoRPv/tvVBW73RhabOhhN2mekV17YqD+JYu1mOu+9zu61q3r1EE72ppuWSs5uuJgEW7h/jqvDoc6EnZcDo8XYdpHNd/acGKQw0ZaiQCYLLKtzFgUm3Sd2/jw+3ZmzfZgYvZo1k/lJTLWGjUOPAQLI7sOTwTe+DGYHOIFL6nLSDKaB0o83CTdOXNzVyOfD8HIDEgPAGYUW24DyLanv2n7FKbkD2A061MdBDuy0A3mBirSFw9IbJuQgptHjRyKiIndY+VvRPYhrDieSSNg10064ESWFOW8r0YAbdaX74sWxvAzaWipPUZQuT02+YNnzGcogMhzeFQK8bqAqQGj1ILKBKNDWKoCYfs0mT9uVatSJpz/T7BZSoJAAaXJX9VO++/O6UNzleDvtFx0JT2NJWLmLwSNfZgEF0NHF7PT15deWxqg0bQK5sTDUkMtTKiHv4aH0kazSRt6/ZmuxAIw1cmeZAFefW3LVc+aaJCERhJyN/9Y/sSCUD7lXrmoa7mzI6sxRGRTlJYZ9RKexXpEM09RG+HQNV7xbg1BqYOB+vyq2KzQnPc4OZO7niBijkZuzY60HzFvEFQZkSPIEheF65xOvE03vinRsjKj+44Xdb577dpjZDPpPePrcy34+aV25G5cA1hJ0PdQVMv6EPZtqKlBwe1j78t6VRTLN3JaoS0bcJKAALBnPbBSQqpWC+9dmx8DWTwJ6F6gcWhUck6SaJ3oXkOBi3M4/sHKIAVlFI0bDJTW0+wD1RmQXFXLxGl+ghmUj0hRyyVB3xev02HzjNpnkGo7pc8Wwg0nZ9eikKpD5pF7ugF7xeNzabeRza/9+FDbSxj5HsZ7o4Tim3oN83jekufxy36aeGpO0RAksvHRQGZCmfDsaEDSla0FxZNvuCx/2npWH/qObzxJ/5ARoue0EffpEwQFiUzHXfqnpNHldBp4RHfmRx7QsWOg29HcZbvmOe2gsM1p92GNJwCcXvNSST6JhHXdqdKCzZQW2h5ZUtKqWe1nSffUXLTKmDBzcDJgZfnzIREXXwvaRD21Xa2gDgkedNOO+d3GNqaWjZi7eFwN85h86UZj1u/JxOk77k3MvdkV6D4nlBBGFZxYaXZ90kRtk8U7Jr4BeRf9BhfL5cUyF7qkYtpRXt0s4YO+yGU5FUc5wKOrYdT4WvHbd60INYzOUMIep3uuyYgop1Q5FsjRYc2PwNToFnbQCijWc97JB+DV+bTUpPlHwVqWRTg4Kwdtc8cQpb6S1AY8W8Do79DNYC26z1Vmjnb2g2u5CkIZkNE79vmMsE8GxuxvoP0izVXMk+hJsbiMl7Gfj3zo8nl5O4z2kc0AItI3mEpXG+5RMmi00t/7oTKQhZAN7rmX0DuaFR+Y8Sjw7f6mCZMb5EtfNX+qV7wjzBE4qRJ2uCH5GoNkiFNamPGjjTH9fWLRuMcppQc/UQE6VFuDYfYu2aS+CWC7DjcgmWKWOzq2V0Pd7A+7Mnx9vyyH99XGqp52IHPOiAShB5luTB4dqRNKtayae6MoKRgqdqhuY8OVG+PP+D06qqwLvmzU+6FBAv8oCj1CAEtGPVtkIdVLvOOP30Dr1xDGx/Dq7xYPsTRRnh99uU5oHqtSC9kAYIjN6GQEm1PYb3KizVV0fALfXIIMRFEa0E2X6CQWlm07Mda2OH8zVcVghTczDAaPyP+aLKo4+YpecpWwMbOVz43KfCMrqUtXHZ2qqd7qySSZbE/sOvlTv0CdwoveAIqkHRYzsV/Ao7LLR3uhtma/berIpOwbEu6OJf0VSsT9jG8l+B7fWI1LJ3tFuOEAxTdcMHVTYo9/9ox1NcpdTevIkQ0mdQXPdak1QX5iC0HrU4IaE5ALsxjqbwHYT7QI3mxL3yy6JVVAwR6RPwJhy0WjlDKFwUDFDZBZtYZSiUPHQPx4dUZgqiVO66mGQ8zQUe6FXHYuJbmjufw2oe1w6lfxLkoZ9SAKXlkrRc4ne0NkcrapO9/b1ObmhtyInXh9/Eaq6wZDBshhx3eD8h5lPQvoDDt014tx3QJ/gLM9ESp0reNm+yZ4mmT14Txmmi07hUcB3V7v20oVaEVscvN5WEi1wwMNI5A4+FKMbEPGQLx+xcJ+z/bBMvqxunABP/Y1Tv2hN7xk0fqlt3tI5hrED+kIW8y8uCtr9SjxSuP4LtjfAoDwDba34yrCAaNLCf2VDqxZq8VwkZ5bzKI7Oq67J8/DREMihYyvyUHqFN0xFjnjyTvS9HDXfAcIKRBm3+x43CHlTtBU7GReRvZ7NHWAN4w+L1v8f2mQ7etRoqyeTMrDmngttT6dgPyLUpZdDZNedW8wZOB33VUiipL+QtrmwHTyNhjAZYY6Mb82o+lFw5z92FErJb/HGeEcqwxqQRD0KgvtI3plTeiFp2VdE0GQdHM4HhwcZivK0fsGyxOoghSqlPBrjKks5ZiE2+THQrJpl5buK939vQcWASbw+NeDod8+WkH+WnN8CzK60o30NbT/A762NdVAowlK/JxAhx25l06wBMpxhXK0Xm7NTgxuiwrI18XwriEbLWU8QVdHioC8cZve5dOBzRYiQU3sFNCTKHi9ar3JaMMWUfD2dEjqGRyKYT/DysD2l4vbJ5mEWUHOiZTLVskhadKWuk31MT3XaPgGywy7N6MTV/GRLON5PAEQrEMj2A57F+zyZhH+QIZb95wQusVvfVGxdr9j4MJ7dONBnFejarta5DxbhNK7GaNkNsR9CbllBiInb3/+ZhFrGgjFwF64AIYU3t9zp7xra2Sdi0llJOKM74hc8wxFdn5yLTawh4R+Jei1sCP41+7SaEK7dBB5K/c7ex28Czv8obPes5GTXUr49/jCqGf/YKvFX2IglLI8Bn9Jz4sqwvqd4uE8VDGR235PKKG76HUxYI7UnnWC3AxMRMfty9DWr1KpVfE/bpKjZnTdC+doyMfVfi5qzvbEhM28L7d9iGh464n2fk/yHDMty+IUcOP9GlHdGFAGMRfh25tBsUOLWLdyegun69zeiB2qDeOuXjT8eB+2WsDR+zE6kWw+qlnm4LC4QmQFp75dDElMfNm8lCxlE7zSYGjEyXaWBSXAmbopIk5Kg5tWu3SvH8bpBzFNStOdoK5j1ftpPUm/OivCiMErw5wNTWfBYf6EaKooZcgab60rPs43efV+ESSdu5zBIftWlbxo0FMETFWPTEWuKi2vOPIKFh3nTdRkB8Mti54VDkx+9Ay7xCDm5CGGWyotFv/D/Xh2zGR0a8ERcnBfrUSiTH41kwE59q9hBDn6R/sRLxbqLGcD5w4XfQ8TOLAkVWzNTvGBXBtlzeRf+SRd/Nfbt79Mori6aHENtTfasWqVSCgeRmshSgqJSvphxFK19scrydm36RfjA9pKBSrvP4B3FUfgV4AUWg+TePYCotwsvX3kqyChsTdvRg2W659RKHq0pOQN4Ej3qHbuI7gCnMofv01o5VctLeR68JfjPLrBy4fBnGzPrS7zN57gz/HLKxrfekmB5UNX3kx2qTyISZm7tk/hQjgaHlWrxV3w09PNgOQsAvuRndbJT1YybtaeTtGDLc78Jn/ImsVGIHumUjwmJVh4avuENno+kyeZix7jqJEN7HMCB20esU+cymEZkdy4VpXPjbym93HsQokX7MxeVozeKFmUXJ8jmA4G6hm8BW0+8o2y7OG4IEGNAE2khBpReVb831rKdRVp3wVdN3trxOpN5MW/KB2VMpknB/M6EJn1fnI5eM6Yb35mSNAgFeCWPbM5axCkficpbtLYsEUmsIxHuAfdeYL3sx8CfizN0eGInxPhLEQduThnz+anxE+igc0bdlqqVucrrSrGdvGGzfx5eIfrMKDsDkc/vZAjv6TErn3FAdRcrH3tHPru4Kx2D2065voSwTA61TvoTwJFmsUpbImlw3MRwfHcJCRzy8Kc0ppwM8vQQxxqnfJstJ3o06/Hi+HJ19RCa/NiMBrWbGOYf30xXOUjNzCoTj75dW67jWx92yIhzBYnKXpNua2XAmqAEmo5El9V69SmEo9if78cWEg1Ia1t4qxJEIA9JmkEZ6ywbroYVIc4A8p4J9sMjpXx+LBaBDPV9IU+1vKtKLr4MuRFHbgE+XZiEkuZko9A1ppdb7QPtZGJLxYrhqO67JnjQCEryAVAcfk2F5yGGiWLewttyAMMdifG1SXe0+jbjaoWqnR7rN9YvaE/NAscFP7FM971Zy9Xon31X6ImeWrAvlg78ez32iUO6n4poRFfERj0gbBfOjC3h1IP9UGXgXg0wSIh8ucU4YOSRflNYn15UkOkSkjJAPrCIyo8l7KVJ8y74A3gHSdui5Sk1tTIgHmYP1laISBmHrWIbxZGGEp+2uK6VDVKFl596whkMI6fVw12h/dkm5bcLlM3aBPi72A2Id8/sfHYX7h6rfTlbhNPLk/ybENjSFeIyPsNQ+hSn9On06/wxShqQngvFTSpoSdKJHAgAt3Je2wBtrAvILmjiVSy76kZX07oZWS2eJ0jTMSz/tdGf1VsOfNkeZUtjS6G1/zKHZOAFg52O9YZCWrx9rFar7rd0klrCgCqvpJ8TItFSLUZ/hHurGcAap2ylty/EYD197WVfF8K+siX29KviY3CxWEgJlo0btiIU5g5Ans6Ok8xJlAKLJXLMTzdLv/IepM1L7udCRkATGl+5O56cIStEflQFdG8DBPmEfFRv4yAGTILJxBAA+e1WODvRt73rB+rEkilUesLjZUr5o5UHUGntwgXXgC8G0MQkS2PjJziWrI6dciLK3TOItL4cT92W/N2PvDqBqXFGeUOw4WCZmrifPZpFaAIA5xe2gztJywNhEzFueaKs/rOI7lA1PJfe7EKvKr/DxsHCzhmrmCk/XBPfRsXZP2fqq2JL02NQ2DbGK5LvCRs2DchRDpeiTWAEYvgDDO778R9liWey3RS054n6ucawq5we8qyfUZJxQFzF7HBfE+kzmerhPPmXVcP1T8aXRZbR+hvwkBBkcfMLRdTXhS6PTi3N2sMSI/OvwBJraacrTw11Wvtz6OGwooiF6AJO3eASjDwxzAFRvN59Qt7D6fo0XtD4N7+Jz0BXnYfRzbEt++5nWRw3zBja7k4AZ8qY+NhEIWQ1QBDZp/u1n/eaYKAE17uDt2iPfjzlUmiavD+6Q3wF4jeMMgutGwG4WenyGfTb/8c23GBr98dGSAU8OmxJGPJdIOGVPIDAQUjPQ18vlkCz3Jrb3IaxNgtFIS4NytJB2VkDTZ4MjvRlEexlBjkKTxOck1u7cpt0aBCxdMUT5nD7cAMT+T8NMIMJLRrEDlqvdzO1QE1P/qkwmnkCzjVVSsHuFBKH0saii3a2hRIocxuUNgF8D/0NIDIcTIeU="
+    },
+    "listing_run_id": "50271789942"
+  },
+  "s57_798da563c6f90d5fdb196df151d63a25": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Planet",
+      "title": "Intern, Electrical Engineer",
+      "location": "San Francisco, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503949167",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503949167",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_6f2e4dd75d468a3760fac2b6b45a9e51": {
+    "record": {
+      "collector": "jobspy",
+      "company": "AV",
+      "title": "Electrical Engineering Intern",
+      "location": "San Luis Obispo, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503789973",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503789973",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_b78f6c27dfd8b6f31ead3147de904317": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Teradyne",
+      "title": "Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
+      "location": "Agoura Hills, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502020938",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502020938",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_85c1458c8e7853add8be0cb9bb6e8c52": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Figure",
+      "title": "Embedded Software Engineering Intern [Summer 2027]",
+      "location": "San Jose, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503294902",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503294902",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
