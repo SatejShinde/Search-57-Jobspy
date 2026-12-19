@@ -8713,5 +8713,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "1d3e246740de7aaa640f2321724da05af69709659ef6c9fe88954ef29b38eb81": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Hadrian",
+      "title": "Robotics Engineer Intern",
+      "location": "San Francisco, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502536585",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502536585",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-19T08:03:30.053593Z",
+    "first_pending_at": 1797667410.05361,
+    "last_progress_at": 1797667410.05361,
+    "attempts_without_progress": 0
   }
 }
