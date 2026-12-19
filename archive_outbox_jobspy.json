@@ -8783,5 +8783,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "ab42245a5933422f5740d623d525737e33c45afb1a93ebe67f80ce6d716669af": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+      "location": "Burlingame, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502805070",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502805070",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-19T21:01:51.034239Z",
+    "first_pending_at": 1797714111.0342567,
+    "last_progress_at": 1797714111.0342567,
+    "attempts_without_progress": 0
   }
 }
