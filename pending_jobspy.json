@@ -1,1 +1,69 @@
-{}
+{
+  "s57_0f2510219b72516fd85ffbe51450fe6b": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Corsair",
+      "title": "HR Automation Engineer Intern",
+      "location": "Milpitas, CA, USA",
+      "platform": "indeed",
+      "jobspy_id": "in-5625d5d3c325eeb9",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.indeed.com/viewjob?jk=5625d5d3c325eeb9",
+      "direct_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/9070",
+      "score": 3
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0,
+    "archive_detail": {
+      "v": 1,
+      "iv": "W9xijfPL2UT7rAiJ",
+      "tag": "Gjd+bmgPw2WmDHze8m11aA==",
+      "ciphertext": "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"
+    },
+    "listing_run_id": "50691994233"
+  },
+  "s57_e53bb594af5b5dcafbca2e1e3b32f0ae": {
+    "record": {
+      "collector": "jobspy",
+      "company": "moss",
+      "title": "Spring '27 Intern - Electrical Engineering",
+      "location": "San Francisco, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4504542297",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4504542297",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_7c68ba08ae4c221656627e7308634d88": {
+    "record": {
+      "collector": "jobspy",
+      "company": "moss",
+      "title": "Summer '27 Intern - Electrical Engineering",
+      "location": "San Francisco, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4504542295",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4504542295",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
