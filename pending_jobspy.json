@@ -1,1 +1,22 @@
-{}
+{
+  "s57_14027139246e439dbf34310138c2e6cc": {
+    "record": {
+      "collector": "jobspy",
+      "company": "MACOM",
+      "title": "Hardware Engineer - Intern",
+      "location": "Newport Beach, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4504518513",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4504518513",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
