@@ -1,1 +1,22 @@
-{}
+{
+  "s57_c5276ff5eb7af21b4a622bc3f311a0fa": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Micron Technology",
+      "title": "Intern - SSD Firmware",
+      "location": "San Jose, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503366581",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503366581",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
