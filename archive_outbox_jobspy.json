@@ -9343,5 +9343,45 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "9b9586dfbbc6d9ed22f7b6f5991ea80c58a38d47a920685b324dfe4908a6a24a": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Moog Inc.",
+      "title": "Intern, Electrical Engineering",
+      "location": "Torrance, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4505104232",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4505104232",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-21T23:02:35.773128Z",
+    "first_pending_at": 1797894155.7731462,
+    "last_progress_at": 1797894155.7731462,
+    "attempts_without_progress": 0
+  },
+  "ad292f5093267a3d9b8012c8a32dd0791cc2c7e38400740f7db9e358fb866a4b": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Heron Power",
+      "title": "Intern, Power Electronics Engineer, Fall 2027",
+      "location": "Scotts Valley, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4505105289",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4505105289",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-21T23:02:35.793069Z",
+    "first_pending_at": 1797894155.7930832,
+    "last_progress_at": 1797894155.7930832,
+    "attempts_without_progress": 0
   }
 }
