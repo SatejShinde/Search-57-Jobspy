@@ -9133,5 +9133,85 @@
       "tag": "vwU8PAhcxIJLneR15XkMgg==",
       "ciphertext": "gD5d68994ax2Oc5lnLJLZd11dl4BGxy7JZPpnF5+DA436rSc237RaFbDYu4MUcKzGoMN9Xey2zKPUEDOTMMlgRIKm6ppCZw9/jmk99l3l4Br4L6ZcJi0vNa+afXlKbZbtLLe+HwFbg6XN5AkA3TJYWXnx3QahlxoSiN6PwHOMvjhSpeQ"
     }
+  },
+  "aee5b83c6ebfa7a59b0f5d0aa599c9ada3ab0b73f36d0542a2123f532fc5c22e": {
+    "record": {
+      "collector": "jobspy",
+      "company": "MechNova",
+      "title": "Electrical Engineering Intern",
+      "location": "Milpitas, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502893402",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502893402",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-21T20:04:33.953079Z",
+    "first_pending_at": 1797883473.9531076,
+    "last_progress_at": 1797883473.9531076,
+    "attempts_without_progress": 0
+  },
+  "94e396f4d9ec74d3ab3854ba2ecac27469df9d97f1d72dcc37af4e6bb617a013": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Hydronexa Solutions",
+      "title": "Electrical Engineering Intern",
+      "location": "Milpitas, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4502869521",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4502869521",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-21T20:04:33.981825Z",
+    "first_pending_at": 1797883473.9818547,
+    "last_progress_at": 1797883473.9818547,
+    "attempts_without_progress": 0
+  },
+  "a42d648c928fbafb416cfb77aaad1caef313368b40c62683ccc484a137bc4d4b": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Leonardo DRS",
+      "title": "Embedded Software Engineer Intern",
+      "location": "Goleta, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503111980",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503111980",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-21T20:04:34.010322Z",
+    "first_pending_at": 1797883474.010353,
+    "last_progress_at": 1797883474.010353,
+    "attempts_without_progress": 0
+  },
+  "828c3baaf025ca3f7c36920e5b63b40cee85332b08a5296cb88168826a6e44fc": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Arcadis",
+      "title": "Electrical Engineer Intern",
+      "location": "Phoenix, AZ, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4474439680",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4474439680",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-21T20:04:34.038058Z",
+    "first_pending_at": 1797883474.0380845,
+    "last_progress_at": 1797883474.0380845,
+    "attempts_without_progress": 0
   }
 }
