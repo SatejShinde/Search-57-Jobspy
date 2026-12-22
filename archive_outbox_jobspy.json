@@ -9623,5 +9623,71 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "fab7314272ffb0ac16dcc0c92d6b4fb36f7b45f6d999ad3b298ecd5f69b75c89": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Soft Materials",
+      "location": "Redmond, WA, USA",
+      "platform": "indeed",
+      "jobspy_id": "in-21779ce32317894f",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.indeed.com/viewjob?jk=21779ce32317894f",
+      "direct_url": "https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000006w9NUAQ&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1086502401129423%2F%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D187943%26rx_id%3D1188496c-fda0-11f1-8b55-f5ae091daede%26rx_job%3Da1KiE0000006w9NUAQ%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T080415Z%26rx_vp%3Dcpc%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3Dindeedorganic",
+      "score": 1
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-22T09:02:39.942419Z",
+    "first_pending_at": 1797930159.9424393,
+    "last_progress_at": 1797930160.1519287,
+    "attempts_without_progress": 0,
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "3ebp/eAMneIdsImZ",
+      "tag": "aPk5OBRTdb6Th8daRcvxbA==",
+      "ciphertext": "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"
+    }
+  },
+  "e558a26e48d6517990d000822ab05a5bc82f458b3fcc23f83917396d2f5e00d3": {
+    "record": {
+      "collector": "jobspy",
+      "company": "AMETEK",
+      "title": "Electrical Engineer Intern, Power Electronics",
+      "location": "San Diego, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4505148533",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4505148533",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-22T09:02:40.176836Z",
+    "first_pending_at": 1797930160.1768556,
+    "last_progress_at": 1797930160.1768556,
+    "attempts_without_progress": 0
+  },
+  "9182c342713389abeaff2f821c5444300ddd0caf2a6b81294db73c0a808506de": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Pioneers",
+      "title": "Electrical Engineering Intern",
+      "location": "Cypress, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503157865",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503157865",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-22T09:02:40.211982Z",
+    "first_pending_at": 1797930160.2120016,
+    "last_progress_at": 1797930160.2120016,
+    "attempts_without_progress": 0
   }
 }
