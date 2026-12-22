@@ -9763,5 +9763,25 @@
       "tag": "1Af5JTZmyaVvs/5qxCShnQ==",
       "ciphertext": "fd1HgUQxMsTI49uwjYU9a0Q/nT87jz3ZGbuFUFlHfMMk+DTYjFdvrd/ue4DMnUaeprxKP+tevPH4feXG3pFuhBtut4zYq4ywpQuYDAAXnP9DHQWNkLDF0W8Pp5qWSlZt+k06OzH+HEq8/BAaIC24Kqg//lPWz08KPrW6foyq3h+b2KEM"
     }
+  },
+  "25a48aa98e40ab5dd374861fde5b7c4698eb408d006b2a9cef60e856f3e6e8c2": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Soft Materials",
+      "location": "Redmond, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503517856",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503517856",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-22T19:02:55.909962Z",
+    "first_pending_at": 1797966175.9099774,
+    "last_progress_at": 1797966175.9099774,
+    "attempts_without_progress": 0
   }
 }
