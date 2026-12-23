@@ -1,1 +1,42 @@
-{}
+{
+  "s57_154961621ff41a44bd979996c5a37ee5": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Samsara",
+      "title": "Electrical Engineering Co-Op",
+      "location": "Seattle, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4488617429",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4488617429",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  },
+  "s57_534893e8a0497105785f4387dc1460af": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Shield",
+      "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+      "location": "Seattle, WA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4495153000",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4495153000",
+      "direct_url": "",
+      "score": 0
+    },
+    "alert_sent": false,
+    "want_description": true,
+    "attempts": 0,
+    "acks": {},
+    "last_attempt": 0
+  }
+}
