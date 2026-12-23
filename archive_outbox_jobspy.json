@@ -10008,5 +10008,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "092d94d50cd1dd36253921b05ada05ba36ed4df1a102dfb63d37fbe23fe2a779": {
+    "record": {
+      "collector": "jobspy",
+      "company": "AV",
+      "title": "Electrical Engineering Intern",
+      "location": "Simi Valley, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4505475911",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4505475911",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-23T02:02:03.961879Z",
+    "first_pending_at": 1797991323.9619002,
+    "last_progress_at": 1797991323.9619002,
+    "attempts_without_progress": 0
   }
 }
