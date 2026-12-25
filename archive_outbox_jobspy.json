@@ -10568,5 +10568,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "130349e0a06d678d36c4cb7121f085512bfe4ee86cdb5fcff0e661ef7e8426cb": {
+    "record": {
+      "collector": "jobspy",
+      "company": "ASML",
+      "title": "Internship-Firmware Engineer",
+      "location": "San Jose, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4498516567",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4498516567",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-25T21:02:35.004794Z",
+    "first_pending_at": 1798232555.004809,
+    "last_progress_at": 1798232555.004809,
+    "attempts_without_progress": 0
   }
 }
