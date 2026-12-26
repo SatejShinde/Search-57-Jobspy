@@ -10673,5 +10673,25 @@
       "tag": "sx0DJyJLpe2KreRjzYV6Yg==",
       "ciphertext": "SaW0x3hqh+4Gi44f29QeqbdpDHHv5OO2qNX3gSlQU4uBlToXeDGm4i/c3hAA2Clc4r3X8pMYLw7ejx7cQGe98P/tEaOnKBXiCB9PdRh5ly/Xz3ahe4pjBgDk82idP46kVNfYYUY7Z7jhPa1RfaaAXdQKNjYHKXDr2FCEjeCf2Zn/W2/1"
     }
+  },
+  "c528d5bc0d5c4e1a70d06f66358d047d9f7aae170837bcf1d90338ce4e3a5e96": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Tech World Networking",
+      "title": "Electrical Engineering Intern",
+      "location": "Milpitas, CA, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4503101165",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4503101165",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-26T15:02:52.170467Z",
+    "first_pending_at": 1798297372.1705043,
+    "last_progress_at": 1798297372.1705043,
+    "attempts_without_progress": 0
   }
 }
