@@ -10621,8 +10621,8 @@
     "retrieval_payload": {},
     "observed_at": "2026-12-26T13:02:19.157115Z",
     "first_pending_at": 1798290139.157129,
-    "last_progress_at": 1798290139.157129,
-    "attempts_without_progress": 1,
+    "last_progress_at": 1798290214.2865427,
+    "attempts_without_progress": 0,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -10631,7 +10631,13 @@
         "exception_type": "ValueError"
       }
     ],
-    "last_error": "invalid_record_or_ciphertext"
+    "last_error": "invalid_record_or_ciphertext",
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "k07cNZLP1CnK+qqC",
+      "tag": "721us/VBVcj03m68Fg0h4A==",
+      "ciphertext": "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"
+    }
   },
   "24dfc5989fdea6c8a95b4f97e8edd609286d4cbc367e57ed0a8c2e121eec5c75": {
     "record": {
@@ -10650,8 +10656,8 @@
     "retrieval_payload": {},
     "observed_at": "2026-12-26T13:02:19.177656Z",
     "first_pending_at": 1798290139.177668,
-    "last_progress_at": 1798290139.177668,
-    "attempts_without_progress": 1,
+    "last_progress_at": 1798290215.0417695,
+    "attempts_without_progress": 0,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -10660,6 +10666,12 @@
         "exception_type": "ValueError"
       }
     ],
-    "last_error": "invalid_record_or_ciphertext"
+    "last_error": "invalid_record_or_ciphertext",
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "AnLJ6l2pyzs4umRK",
+      "tag": "sx0DJyJLpe2KreRjzYV6Yg==",
+      "ciphertext": "SaW0x3hqh+4Gi44f29QeqbdpDHHv5OO2qNX3gSlQU4uBlToXeDGm4i/c3hAA2Clc4r3X8pMYLw7ejx7cQGe98P/tEaOnKBXiCB9PdRh5ly/Xz3ahe4pjBgDk82idP46kVNfYYUY7Z7jhPa1RfaaAXdQKNjYHKXDr2FCEjeCf2Zn/W2/1"
+    }
   }
 }
