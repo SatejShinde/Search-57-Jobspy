@@ -10866,8 +10866,8 @@
     "retrieval_payload": {},
     "observed_at": "2026-12-28T18:04:05.744624Z",
     "first_pending_at": 1798481045.7446458,
-    "last_progress_at": 1798481045.7446458,
-    "attempts_without_progress": 1,
+    "last_progress_at": 1798481119.038006,
+    "attempts_without_progress": 0,
     "work_errors": [
       {
         "component": "private_archive_write",
@@ -10876,6 +10876,12 @@
         "exception_type": "ValueError"
       }
     ],
-    "last_error": "invalid_record_or_ciphertext"
+    "last_error": "invalid_record_or_ciphertext",
+    "encrypted_detail": {
+      "v": 1,
+      "iv": "doskS7SpQnlsvczQ",
+      "tag": "uLnvuWNv1QUC3Gr9BX8vUA==",
+      "ciphertext": "Po2OU35Mm5pfFRZzZI3yxnl9qVHp1R2dF5ABNSQFP/lrOjhYkxUzBs6GbNSAtiCzzLFYtRwX6fsVZRbktuNwQIxCTvH6aml91mazk95F9zy8C2VtQcJrFDeb1cS93lmk+esM4G4mAUeu1XPlpEJJpmPHWk8eXXRFwoqGpOZ3/Gzlil3r"
+    }
   }
 }
