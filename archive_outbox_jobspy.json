@@ -10953,5 +10953,25 @@
       }
     ],
     "last_error": "invalid_record_or_ciphertext"
+  },
+  "2661428033bdb1018dfdcc52203475db0fafee2ca8d85bc4e0adcde938ce3dbd": {
+    "record": {
+      "collector": "jobspy",
+      "company": "Precision Castparts",
+      "title": "Intern, Automation Engineering",
+      "location": "Phoenix, AZ, USA",
+      "platform": "linkedin",
+      "jobspy_id": "li-4506876738",
+      "ats_id": "",
+      "requisition_id": "",
+      "url": "https://www.linkedin.com/jobs/view/4506876738",
+      "direct_url": "",
+      "score": 0
+    },
+    "retrieval_payload": {},
+    "observed_at": "2026-12-29T05:45:18.740345Z",
+    "first_pending_at": 1798523118.7403631,
+    "last_progress_at": 1798523118.7403631,
+    "attempts_without_progress": 0
   }
 }
